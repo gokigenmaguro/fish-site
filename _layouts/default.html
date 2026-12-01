@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} | {{ site.title }}</title>
+<style>
+  :root{
+    --sea:#35c4e8; --sea-dark:#7fdcff; --aqua:#0a2236; --ink:#dbeef7; --muted:#7fa6ba;
+    --card:#0a2236; --line:#1d4e6b; --accent:#ffb703; --bg:#04121f;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg)}
+  header{background:linear-gradient(135deg,#062a44,#0b5fa5);color:#fff;padding:28px 20px 22px}
+  header .wrap, main, footer .wrap{max-width:960px;margin:0 auto}
+  header h1{margin:0;font-size:30px;letter-spacing:.08em;font-weight:800}
+  header p{margin:6px 0 0;opacity:.92;font-size:13px;letter-spacing:.14em}
+  nav{margin-top:14px}
+  nav a{color:#fff;text-decoration:none;margin-right:16px;font-size:14px;border-bottom:2px solid var(--accent);padding-bottom:2px}
+  main{padding:22px 20px 10px}
+  .lead{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:15px;line-height:1.8}
+  .lead a{color:var(--sea);font-weight:700}
+  h2{font-size:19px;margin:30px 0 12px;color:#eaf7ff;letter-spacing:.06em;border-left:4px solid var(--sea);padding-left:10px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+  .card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .card::before,.card::after{content:"";position:absolute;width:16px;height:16px;border:2px solid var(--sea);opacity:.85}
+  .card::before{top:-2px;left:-2px;border-right:none;border-bottom:none;border-top-left-radius:10px}
+  .card::after{bottom:-2px;right:-2px;border-left:none;border-top:none;border-bottom-right-radius:10px}
+  .card img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:6px;display:block;margin-bottom:10px}
+  .card .no{display:inline-block;border:1px solid var(--sea);color:var(--sea);font-size:12px;font-weight:700;border-radius:4px;padding:2px 10px;letter-spacing:.08em}
+  .card .special{background:var(--accent);color:#231a00;border-color:var(--accent)}
+  .card h3{margin:10px 0 2px;font-size:17px;color:#fff}
+  .card .sci{font-style:italic;color:var(--muted);font-size:13px;margin:0}
+  .card .fam{display:inline-block;margin-top:8px;font-size:12px;color:var(--sea-dark);background:rgba(53,196,232,.12);border-radius:4px;padding:2px 8px}
+  .card .date{margin:10px 0 0;font-size:12px;color:var(--muted)}
+  .card .links{margin-top:8px;font-size:13px}
+  .card .links a{color:var(--sea);font-weight:700;text-decoration:none}
+  footer{padding:18px 20px 30px;color:var(--muted);font-size:12px}
+  footer a{color:var(--muted)}
+  .ad-slot{border:1.5px dashed var(--muted);background:rgba(255,255,255,.03);border-radius:12px;padding:16px;text-align:center;margin:18px 0}
+  .ad-label{display:block;font-size:11px;color:var(--muted);letter-spacing:.25em;margin-bottom:6px}
+  .ad-ph{margin:0;color:var(--muted);font-size:14px}
+  .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .stats span{border:1px solid var(--sea);color:#eaf7ff;font-size:13px;font-weight:700;border-radius:999px;padding:4px 14px;letter-spacing:.05em}
+  .stats span b{color:var(--accent);font-size:16px}
+  .gateways{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px}
+  .gate{display:block;background:rgba(53,196,232,.06);border:1px solid var(--sea);border-radius:10px;padding:18px;text-decoration:none;color:var(--ink)}
+  .gate .g-title{font-size:19px;font-weight:700;color:#fff;margin:0 0 6px;letter-spacing:.05em}
+  .gate .g-sub{font-size:13px;color:var(--muted);margin:0;line-height:1.7}
+  .gate .g-count{font-size:24px;font-weight:700;color:var(--sea)}
+  .card.sq img{aspect-ratio:1}
+  .card.ad-card{border-style:dashed;background:rgba(255,255,255,.03);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:200px}
+  .card.ad-card::before,.card.ad-card::after{display:none}
+  /* --- Hero / animation --- */
+  header{position:relative;overflow:hidden;padding:40px 20px 56px}
+  header::before{content:"";position:absolute;inset:0;background-image:var(--hero);background-size:cover;background-position:center 40%}
+  header::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(3,17,30,.92) 25%,rgba(4,26,44,.55) 65%,rgba(4,26,44,.3))}
+  .scanline{position:absolute;left:0;right:0;height:64px;z-index:1;background:linear-gradient(180deg,transparent,rgba(53,196,232,.14),transparent);animation:scan 7s ease-in-out infinite}
+  @keyframes scan{0%,100%{top:-10%}50%{top:96%}}
+  header .wrap{position:relative;z-index:3}
+  header h1{text-shadow:0 2px 14px rgba(0,0,0,.6)}
+  header p{text-shadow:0 1px 8px rgba(0,0,0,.6)}
+  .bubble{position:absolute;bottom:-24px;border-radius:50%;background:rgba(255,255,255,.3);box-shadow:inset 0 0 6px rgba(255,255,255,.55);z-index:2;animation:rise linear infinite}
+  @keyframes rise{to{transform:translateY(-340px);opacity:0}}
+  .fish{position:absolute;top:24%;left:-90px;width:74px;z-index:2;opacity:.45;animation:swim 26s linear infinite}
+  @keyframes swim{0%{transform:translate(0,0)}25%{transform:translate(30vw,-10px)}50%{transform:translate(60vw,6px)}75%{transform:translate(90vw,-8px)}100%{transform:translate(120vw,0)}}
+  .waves{position:absolute;left:0;bottom:-2px;width:200%;height:30px;z-index:2;animation:wave 9s linear infinite}
+  .waves.w2{opacity:.4;animation-duration:15s;animation-direction:reverse}
+  @keyframes wave{to{transform:translateX(-50%)}}
+  .card{transition:transform .25s ease,box-shadow .25s ease}
+  .card:hover{transform:translateY(-5px);box-shadow:0 12px 28px rgba(53,196,232,.22)}
+  .gate{transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+  .gate:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(53,196,232,.25);background:rgba(53,196,232,.12)}
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){
+    .bubble,.fish,.waves,.scanline{animation:none}
+    .reveal{opacity:1;transform:none;transition:none}
+    .card,.gate{transition:none}
+  }
+</style>
+</head>
+<body>
+<header style="--hero:url('{{ "/assets/hero.jpg" | relative_url }}')">
+  <span class="bubble" style="left:12%;width:12px;height:12px;animation-duration:7s"></span>
+  <span class="bubble" style="left:26%;width:7px;height:7px;animation-duration:9s;animation-delay:1.2s"></span>
+  <span class="bubble" style="left:58%;width:10px;height:10px;animation-duration:8s;animation-delay:.6s"></span>
+  <span class="bubble" style="left:74%;width:6px;height:6px;animation-duration:6s;animation-delay:2s"></span>
+  <span class="bubble" style="left:88%;width:14px;height:14px;animation-duration:10s;animation-delay:.3s"></span>
+  <svg class="fish" viewBox="0 0 100 40" aria-hidden="true"><path d="M4 20 Q30 2 58 14 L88 4 Q80 20 88 36 L58 26 Q30 38 4 20 Z M70 16 a3.4 3.4 0 1 0 .1 0" fill="#fff"/></svg>
+  <svg class="waves" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 15 Q75 2 150 15 T300 15 T450 15 T600 15 T750 15 T900 15 T1050 15 T1200 15 T1350 15 T1500 15 T1650 15 T1800 15 T1950 15 T2100 15 T2250 15 T2400 15 L2400 30 L0 30 Z" fill="#04121f"/></svg>
+  <svg class="waves w2" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 Q75 6 150 18 T300 18 T450 18 T600 18 T750 18 T900 18 T1050 18 T1200 18 T1350 18 T1500 18 T1650 18 T1800 18 T1950 18 T2100 18 T2250 18 T2400 18 L2400 30 L0 30 Z" fill="#04121f"/></svg>
+  <div class="wrap">
+    <h1>{{ site.title }}</h1>
+    <p>FISH ANALYZER｜魚を解析するショート図鑑</p>
+    <nav>
+      <a href="{{ '/' | relative_url }}">全話一覧</a>
+      <a href="{{ '/about.html' | relative_url }}">このチャンネルについて</a>
+      <a href="https://www.youtube.com/@gokigenmaguro">YouTube</a>
+    </nav>
+  </div>
+</header>
+<main>
+{% include ad.html %}
+{{ content }}
+{% include ad.html %}
+</main>
+<footer>
+  <div class="wrap">撮影地：小笠原諸島・父島が中心 ／ 映像素材はPIXTAでも販売しています ／ <a href="{{ '/privacy.html' | relative_url }}">プライバシーポリシー</a></div>
+</footer>
+<script>
+(function(){
+  var els = document.querySelectorAll('.card, .gate, .lead, main h2');
+  if(!('IntersectionObserver' in window)){ return; }
+  els.forEach(function(el){ el.classList.add('reveal'); });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold: 0.08});
+  els.forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>

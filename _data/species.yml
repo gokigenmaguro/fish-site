@@ -1,0 +1,8 @@
+# 釣魚図鑑（Instagram）の魚種データ。本格運用ではスプレッドシートから生成する
+- no: 87
+  name: キチヌ
+  scientific: Acanthopagrus latus
+  family: タイ科
+  date: 2024-05-25
+  image: /assets/kichinu.jpg
+  url: /species/kichinu.html

@@ -1,0 +1,110 @@
+- no: 1
+  name: ホウライヒメジ
+  image: /assets/ep01.jpg
+  scientific: Parupeneus ciliatus
+  family: ヒメジ科
+  date: 公開済み
+- no: 2
+  name: ツノダシ
+  image: /assets/ep02.jpg
+  scientific: Zanclus cornutus
+  family: ツノダシ科
+  date: 公開済み
+- no: 3
+  name: ミナミイソスズメダイ
+  image: /assets/ep03.jpg
+  scientific: Pomacentrus sp.
+  family: スズメダイ科
+  date: 公開済み
+- no: 4
+  name: スジクロハギ
+  image: /assets/ep04.jpg
+  scientific: Acanthurus leucopareius
+  family: ニザダイ科
+  date: 公開済み
+- no: 5
+  name: ハクセイハギ
+  image: /assets/ep05.jpg
+  scientific: Cantherhines dumerilii
+  family: カワハギ科
+  date: 公開済み
+- no: 6
+  name: アジアコショウダイ幼魚
+  image: /assets/ep06.jpg
+  scientific: Plectorhinchus picus
+  family: イサキ科
+  date: 公開済み
+- no: 7
+  name: ノコギリダイ
+  image: /assets/ep07.jpg
+  scientific: Gnathodentex aureolineatus
+  family: フエフキダイ科
+  date: 公開済み
+- no: 8
+  name: マダラハタ
+  image: /assets/ep08.jpg
+  scientific: Epinephelus polyphekadion
+  family: ハタ科
+  date: 公開済み
+- no: 9
+  name: タテジマキンチャクダイ
+  image: /assets/ep09.jpg
+  scientific: Pomacanthus imperator
+  family: キンチャクダイ科
+  date: 公開済み
+- no: 10
+  name: アオウミガメ
+  image: /assets/ep10.jpg
+  scientific: Chelonia mydas
+  family: ウミガメ科
+  date: 公開済み
+  note: スペシャル版
+- no: 11
+  name: ナンヨウブダイ
+  image: /assets/ep11.jpg
+  scientific: Chlorurus microrhinos
+  family: ブダイ科
+  date: 2026-12-02 公開
+  pixta: https://pixta.jp/footage/144587376
+- no: 12
+  name: アカヒメジ
+  image: /assets/ep12.jpg
+  scientific: Mulloidichthys vanicolensis
+  family: ヒメジ科
+  date: 2026-12-04 公開
+- no: 13
+  name: フタスジリュウキュウスズメダイ
+  image: /assets/ep13.jpg
+  scientific: Dascyllus reticulatus
+  family: スズメダイ科
+  date: 2026-12-07 公開
+- no: 14
+  name: バラハタ
+  image: /assets/ep14.jpg
+  scientific: Variola louti
+  family: ハタ科
+  date: 2026-12-09 公開
+- no: 15
+  name: ニセフウライチョウチョウウオ
+  image: /assets/ep15.jpg
+  scientific: Chaetodon lineolatus
+  family: チョウチョウウオ科
+  date: 2026-12-11 公開
+- no: 16
+  name: ムスメハギ
+  image: /assets/ep16.jpg
+  scientific: Sufflamen bursa
+  family: モンガラカワハギ科
+  date: 2026-12-14 公開
+- no: 17
+  name: ロクセンスズメダイ
+  image: /assets/ep17.jpg
+  scientific: Abudefduf sexfasciatus
+  family: スズメダイ科
+  date: 2026-12-16 公開
+- no: 18
+  name: キイロハギ
+  image: /assets/ep18.jpg
+  scientific: Zebrasoma flavescens
+  family: ニザダイ科
+  date: 2026-12-18 公開

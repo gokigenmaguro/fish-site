@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.name }} | {{ site.title }}</title>
+<style>
+  :root{
+    --sea:#0b5fa5; --sea-dark:#073d6b; --aqua:#e8f4fb; --ink:#16303f; --muted:#5b7a8c;
+    --card:#ffffff; --line:#d7e7f1; --accent:#ffb703;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:var(--aqua)}
+  header{background:linear-gradient(135deg,var(--sea-dark),var(--sea));color:#fff;padding:28px 20px 22px}
+  header .wrap, main, footer .wrap{max-width:960px;margin:0 auto}
+  header h1{margin:0;font-size:26px;letter-spacing:.04em}
+  header p{margin:6px 0 0;opacity:.9;font-size:14px}
+  nav{margin-top:14px}
+  nav a{color:#fff;text-decoration:none;margin-right:16px;font-size:14px;border-bottom:2px solid var(--accent);padding-bottom:2px}
+  main{padding:22px 20px 10px}
+  .crumb{font-size:13px;color:var(--muted);margin-bottom:12px}
+  .crumb a{color:var(--sea);text-decoration:none;font-weight:700}
+  .spec{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .spec .no{display:inline-block;background:var(--sea);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px}
+  .spec h2{margin:10px 0 2px;font-size:28px}
+  .spec .sci{font-style:italic;color:var(--muted);margin:0 0 14px}
+  .spec img.photo{width:100%;max-width:560px;border-radius:10px;display:block}
+  table.spec-table{border-collapse:collapse;margin:16px 0;font-size:14px}
+  table.spec-table th{background:var(--aqua);color:var(--sea-dark);text-align:left;padding:6px 12px;border:1px solid var(--line)}
+  table.spec-table td{padding:6px 12px;border:1px solid var(--line)}
+  .spec h3{font-size:17px;color:var(--sea-dark);margin:22px 0 8px;border-left:4px solid var(--accent);padding-left:8px}
+  .spec p, .spec li{font-size:15px;line-height:1.8}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-top:12px}
+  .gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block}
+  .gallery figure{margin:0}
+  .gallery figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+  .btn{display:inline-block;background:var(--sea);color:#fff;text-decoration:none;font-weight:700;border-radius:8px;padding:10px 18px;margin-top:8px}
+  .pager{display:flex;justify-content:space-between;margin:18px 0;font-size:14px}
+  .pager a{color:var(--sea);font-weight:700;text-decoration:none}
+  .ad-slot{border:1.5px dashed var(--muted);background:#fff;border-radius:12px;padding:16px;text-align:center;margin:18px 0}
+  .ad-label{display:block;font-size:11px;color:var(--muted);letter-spacing:.25em;margin-bottom:6px}
+  .ad-ph{margin:0;color:var(--muted);font-size:14px}
+  footer{padding:18px 20px 30px;color:var(--muted);font-size:12px}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>{{ site.title }}</h1>
+    <p>釣った魚の図鑑｜全{{ site.species_count }}種</p>
+    <nav>
+      <a href="{{ '/' | relative_url }}">魚種一覧</a>
+      <a href="https://www.instagram.com/gokigenmaguro">Instagram</a>
+      <a href="https://www.youtube.com/@gokigenmaguro">YouTube</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <p class="crumb"><a href="{{ '/' | relative_url }}">魚種一覧</a> ＞ {{ page.name }}</p>
+  <article class="spec">
+    <span class="no">Fish No.{{ page.no }}</span>
+    <h2>{{ page.name }}</h2>
+    <p class="sci">{{ page.scientific }}</p>
+    {% if page.image %}<img class="photo" src="{{ page.image | relative_url }}" alt="{{ page.name }}">{% endif %}
+    <table class="spec-table">
+      <tr><th>分類</th><td>{{ page.order }} {{ page.family }} {{ page.genus }}</td></tr>
+      <tr><th>釣った日（投稿日）</th><td>{{ page.date }}</td></tr>
+      {% if page.lure %}<tr><th>使用ルアー</th><td>{{ page.lure }}</td></tr>{% endif %}
+    </table>
+    {% if page.photos %}
+    <h3>写真</h3>
+    <div class="gallery">
+      {% for ph in page.photos %}
+      <figure><img src="{{ ph.src | relative_url }}" alt="{{ page.name }}"><figcaption>{{ ph.caption }}</figcaption></figure>
+      {% endfor %}
+    </div>
+    {% endif %}
+    {{ content }}
+    {% if page.instagram %}<a class="btn" href="{{ page.instagram }}">Instagramの投稿を見る</a>{% endif %}
+  </article>
+  {% include ad.html %}
+  <div class="pager">
+    <a href="{{ '/' | relative_url }}">← 魚種一覧へ戻る</a>
+  </div>
+</main>
+<footer>
+  <div class="wrap">自分で釣った魚だけの釣魚図鑑 ／ <a href="{{ '/privacy.html' | relative_url }}">プライバシーポリシー</a></div>
+</footer>
+</body>
+</html>
