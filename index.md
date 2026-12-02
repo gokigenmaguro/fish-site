@@ -1,19 +1,20 @@
 ---
 layout: default
 title: トップ
+hero: true
 ---
 
 <div class="lead">
 釣って、出会って、記録する魚図鑑です。自分で釣った魚だけを集めた「釣魚図鑑」と、小笠原の水中で出会った魚を解析する動画シリーズ「FISH ANALYZER」の2つのコレクションを公開しています。
 <div class="stats">
-  <span>釣魚図鑑 <b>87</b> 種（目標100種）</span>
+  <span>釣魚図鑑 <b>88</b> 種（目標100種）</span>
   <span>FISH ANALYZER <b>18</b> 話</span>
 </div>
 <div class="gateways">
   <a class="gate" href="{{ '/zukan/' | relative_url }}">
     <p class="g-title">🎣 釣魚図鑑</p>
     <p class="g-sub">自分で釣った魚だけの図鑑。写真と解説文で1種ずつ紹介します。</p>
-    <p class="g-count">87種</p>
+    <p class="g-count">88種</p>
   </a>
   <a class="gate" href="#analyzer">
     <p class="g-title">🔍 FISH ANALYZER</p>
@@ -39,7 +40,7 @@ title: トップ
 {% endfor %}
 </div>
 
-<p>全87種の一覧は<a href="{{ '/zukan/' | relative_url }}">釣魚図鑑の索引ページ</a>から（あいうえお順・科別）。</p>
+<p>全88種の一覧は<a href="{{ '/zukan/' | relative_url }}">釣魚図鑑の索引ページ</a>から（あいうえお順・科別）。</p>
 
 <h2 id="analyzer">FISH ANALYZER（YouTubeシリーズ）</h2>
 
