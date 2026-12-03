@@ -8,7 +8,7 @@ scientific: Zanclus cornutus
 family: ツノダシ科
 image: /assets/ep02.jpg
 date: "公開済み"
-youtube: "https://www.youtube.com/shorts/F0mZzQ8nKkY"
+youtube: "https://www.youtube.com/shorts/aqSEfoKg69c"
 size: "最大約23cm"
 distribution: "インド太平洋のサンゴ礁"
 features: "糸のように長く伸びる背ビレが特徴。主に海綿を食べる昼行性の魚で、英語では「Moorish idol」と呼ばれている。"

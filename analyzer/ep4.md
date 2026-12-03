@@ -8,7 +8,7 @@ scientific: Acanthurus leucopareius
 family: ニザダイ科
 image: /assets/ep04.jpg
 date: "公開済み"
-youtube: "https://www.youtube.com/shorts/y3lSdzFZ5r8"
+youtube: "https://www.youtube.com/shorts/zydch3gyKHE"
 size: "約25cm"
 distribution: "中・西部太平洋の浅いサンゴ礁"
 features: "目の後ろの白と黒の帯と、尾の付け根の白い帯が目印。波当たりの強い浅場で大きな群れを作り、岩の藻類を削り取って食べる。"
