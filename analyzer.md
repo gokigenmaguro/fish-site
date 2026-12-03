@@ -5,14 +5,14 @@ permalink: /analyzer/
 ---
 
 <div class="lead">
-各地の海の水中で出会った魚を、ゲームの解析画面のような演出で「解析」するYouTubeショート動画シリーズ「FISH ANALYZER」の全話一覧です。第1話から順に並べています。あいうえお順さくいんからも探せます。
+各地の海の水中で出会った魚を、ゲームの解析画面のような演出で「解析」するYouTubeショート動画シリーズ「FISH ANALYZER」の全話一覧です。動画はYouTubeチャンネル「<a href="https://www.youtube.com/@gokigenmaguro">ごきげんまぐろの魚図鑑</a>」で公開しています。第1話から順に並べています。あいうえお順索引からも探せます。
 </div>
 
-## あいうえお順さくいん
+## あいうえお順索引
 
 <div class="lead">
 {% assign sorted = site.data.episodes | sort: "name" %}
-{% for ep in sorted %}<a href="{{ '/analyzer/ep' | append: ep.num | append: '/' | relative_url }}">{{ ep.name }}（第{{ ep.num }}話）</a>{% unless forloop.last %} ／ {% endunless %}{% endfor %}
+{% for ep in sorted %}<a href="{{ '/analyzer/ep' | append: ep.num | append: '/' | relative_url }}">{{ ep.name }}</a>{% unless forloop.last %} ／ {% endunless %}{% endfor %}
 </div>
 
 ## 全話一覧（第1話から）

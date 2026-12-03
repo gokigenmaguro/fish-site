@@ -6,18 +6,14 @@ hero: true
 
 <div class="lead">
 釣って、出会って、記録する魚図鑑です。自分で釣った魚だけを集めた「釣魚図鑑」と、各地の海の水中で出会った魚を解析する動画シリーズ「FISH ANALYZER」の2つのコレクションを公開しています。
-<div class="stats">
-  <span>釣魚図鑑 <b>88</b> 種（目標100種）</span>
-  <span>FISH ANALYZER <b>18</b> 話</span>
-</div>
 <div class="gateways">
   <a class="gate" href="{{ '/species/' | relative_url }}">
-    <p class="g-title">🎣 釣魚図鑑</p>
+    <p class="g-title"><svg class="g-icon" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.6" cy="6.4" r="1.3" fill="#fff" stroke="none"/></svg>釣魚図鑑</p>
     <p class="g-sub">自分で釣った魚だけの図鑑。写真と解説文で1種ずつ紹介します。</p>
     <p class="g-count">88種</p>
   </a>
-  <a class="gate" href="#analyzer">
-    <p class="g-title">🔍 FISH ANALYZER</p>
+  <a class="gate" href="{{ '/analyzer/' | relative_url }}">
+    <p class="g-title"><svg class="g-icon" viewBox="0 0 24 24"><rect x="1.8" y="5" width="20.4" height="14" rx="4" fill="#ff0033"/><path d="M10 9.2v5.6L15 12z" fill="#fff"/></svg>FISH ANALYZER</p>
     <p class="g-sub">各地の海の水中映像を「解析」するYouTubeショート動画シリーズ。</p>
     <p class="g-count">全18話</p>
   </a>
@@ -41,13 +37,13 @@ hero: true
 {% endfor %}
 </div>
 
-<p>全88種の一覧は<a href="{{ '/species/' | relative_url }}">釣魚図鑑の索引ページ</a>から（あいうえお順・科別）。</p>
+<p>全88種の一覧は<a href="{{ '/species/' | relative_url }}">釣魚図鑑の索引ページ</a>から（あいうえお順・科別系統図）。</p>
 
-<h2 id="analyzer">FISH ANALYZER（YouTubeシリーズ）</h2>
+<h2>FISH ANALYZER（新着）</h2>
 
 <div class="grid">
 {% assign eps = site.data.episodes | reverse %}
-{% for ep in eps limit:8 %}
+{% for ep in eps limit:7 %}
   <article class="card">
     {% if ep.image %}<a href="{{ '/analyzer/ep' | append: ep.num | append: '/' | relative_url }}"><img src="{{ ep.image | relative_url }}" alt="{{ ep.name }}"></a>{% endif %}
     <span class="num">第{{ ep.num }}話</span>{% if ep.note %} <span class="num special">{{ ep.note }}</span>{% endif %}
@@ -66,4 +62,4 @@ hero: true
 {% endfor %}
 </div>
 
-<p>FISH ANALYZERの全話一覧は<a href="{{ '/analyzer/' | relative_url }}">フィッシュアナライザーページ</a>から（第1話から・あいうえお順さくいん付き）。</p>
+<p>FISH ANALYZERの全話一覧は<a href="{{ '/analyzer/' | relative_url }}">フィッシュアナライザーページ</a>から（第1話から・あいうえお順索引付き）。</p>

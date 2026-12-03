@@ -52,6 +52,11 @@
   .ad-ph{margin:0;color:var(--muted);font-size:14px}
   footer{padding:18px 20px 30px;color:var(--muted);font-size:12px}
   footer a{color:var(--muted)}
+  header.hero-video-bg{height:clamp(340px,60vh,560px);container-type:size;display:flex;align-items:flex-end}
+  header.hero-video-bg::after{z-index:2;background:linear-gradient(180deg,rgba(3,17,30,.28) 0%,rgba(3,17,30,.05) 45%,rgba(3,17,30,.50) 100%)}
+  .hero-bg{position:absolute;inset:0;overflow:hidden;z-index:1;background:#000}
+  .hero-bg iframe{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:max(100cqw,177.78cqh);height:max(56.25cqw,100cqh);border:0;pointer-events:none}
+  header.hero-video-bg .wrap{z-index:3}
 </style>
 {% if site.google_analytics %}
 <!-- Google Analytics (GA4) -->
@@ -65,15 +70,15 @@
 {% endif %}
 </head>
 <body>
-<header style="--hero:url('{{ "/assets/hero.jpg" | relative_url }}')">
+<header class="hero-video-bg" style="--hero:url('{{ "/assets/hero.jpg" | relative_url }}')">
+  <div class="hero-bg"><iframe src="https://www.youtube.com/embed/{{ site.hero_youtube }}?autoplay=1&mute=1&loop=1&playlist={{ site.hero_youtube }}&controls=0&playsinline=1&rel=0" title="ごきげんまぐろの魚図鑑 ヒーロー映像" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>
   <div class="wrap">
     <h1>{{ site.title }}</h1>
     <p>FISH ANALYZER｜全{{ site.episodes_count }}話</p>
     <nav>
-      <a href="{{ '/' | relative_url }}">トップ</a>
-      <a href="{{ '/analyzer/' | relative_url }}">全話一覧</a>
-      <a href="{{ '/species/' | relative_url }}">釣魚図鑑 索引</a>
-      <a href="https://www.youtube.com/@gokigenmaguro">YouTube</a>
+      <a href="{{ '/' | relative_url }}">ホーム</a>
+      <a href="{{ '/species/' | relative_url }}">釣魚図鑑</a>
+      <a href="{{ '/analyzer/' | relative_url }}">FISH ANALYZER</a>
     </nav>
   </div>
 </header>
@@ -96,9 +101,6 @@
     {% endif %}
     {% if page.youtube %}
     <h3>動画</h3>
-    <div class="video">
-      <iframe src="https://www.youtube-nocookie.com/embed/{{ page.youtube | split: '/' | last }}" title="FISH ANALYZER {{ page.title }}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
-    </div>
     <a class="btn" href="{{ page.youtube }}">YouTubeで見る</a>
     {% else %}
     <div class="soon">このエピソードは <b>{{ page.date }}</b> です。公開後にここで見られるようになります。</div>

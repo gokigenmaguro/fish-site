@@ -76,6 +76,14 @@
   .card:hover{transform:translateY(-5px);box-shadow:0 12px 28px rgba(53,196,232,.22)}
   .gate{transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
   .gate:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(53,196,232,.25);background:rgba(53,196,232,.12)}
+  .tree details{border:1px solid var(--line);border-radius:10px;background:var(--card);margin:10px 0;padding:6px 16px}
+  .tree summary{cursor:pointer;font-size:16px;font-weight:700;color:#eaf7ff;padding:8px 0;letter-spacing:.04em}
+  .tree .genus{margin:6px 0 12px 14px}
+  .tree .gname{font-style:italic;color:var(--sea-dark);font-size:14px;font-weight:700}
+  .tree ul{list-style:none;margin:6px 0 10px;padding:0 0 0 12px;border-left:2px solid var(--line)}
+  .tree li{margin:5px 0;font-size:14px}
+  .tree li a{color:var(--sea);text-decoration:none;font-weight:700}
+  .g-icon{display:inline-block;width:20px;height:20px;vertical-align:-3px;margin-right:7px}
   .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
   .reveal.in{opacity:1;transform:none}
   @media (prefers-reduced-motion: reduce){
@@ -96,10 +104,8 @@
 {% endif %}
 </head>
 <body>
-<header{% if page.hero %} class="hero-video-bg"{% endif %} style="--hero:url('{{ "/assets/hero.jpg" | relative_url }}')">
-  {% if page.hero %}
+<header class="hero-video-bg" style="--hero:url('{{ "/assets/hero.jpg" | relative_url }}')">
   <div class="hero-bg"><iframe src="https://www.youtube.com/embed/{{ site.hero_youtube }}?autoplay=1&mute=1&loop=1&playlist={{ site.hero_youtube }}&controls=0&playsinline=1&rel=0" title="ごきげんまぐろの魚図鑑 ヒーロー映像" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>
-  {% endif %}
   <span class="bubble" style="left:12%;width:12px;height:12px;animation-duration:7s"></span>
   <span class="bubble" style="left:26%;width:7px;height:7px;animation-duration:9s;animation-delay:1.2s"></span>
   <span class="bubble" style="left:58%;width:10px;height:10px;animation-duration:8s;animation-delay:.6s"></span>
@@ -112,9 +118,9 @@
     <h1>{{ site.title }}</h1>
     <p>FISH ANALYZER｜魚を解析するショート図鑑</p>
     <nav>
-      <a href="{{ '/analyzer/' | relative_url }}">全話一覧</a>
-      <a href="{{ '/about.html' | relative_url }}">このチャンネルについて</a>
-      <a href="https://www.youtube.com/@gokigenmaguro">YouTube</a>
+      <a href="{{ '/' | relative_url }}">ホーム</a>
+      <a href="{{ '/species/' | relative_url }}">釣魚図鑑</a>
+      <a href="{{ '/analyzer/' | relative_url }}">FISH ANALYZER</a>
     </nav>
   </div>
 </header>
@@ -124,7 +130,7 @@
 {% include ad.html %}
 </main>
 <footer>
-  <div class="wrap">撮影地：各地の海 ／ 映像素材はPIXTAでも販売しています ／ <a href="{{ '/privacy.html' | relative_url }}">プライバシーポリシー</a></div>
+  <div class="wrap">撮影地：各地の海 ／ 映像素材は<a href="https://creator.pixta.jp/@gokigenmaguro">PIXTA</a>でも販売しています ／ <a href="{{ '/privacy.html' | relative_url }}">プライバシーポリシー</a></div>
 </footer>
 <script>
 (function(){
