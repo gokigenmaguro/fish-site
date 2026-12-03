@@ -1,9 +1,10 @@
 title: ごきげんまぐろの魚図鑑
-description: 小笠原諸島・父島の水中で出会った魚を「解析」するショート動画シリーズ FISH ANALYZER の公式まとめサイト
+description: 各地の海の水中で出会った魚を「解析」するショート動画シリーズ FISH ANALYZER の公式まとめサイト
 lang: ja
 baseurl: "/fish-site"
 url: ""
 species_count: 88
+episodes_count: 18
 
 google_analytics: ""  # GA4測定ID（G-XXXXXXXXXX）を入れると全ページに計測タグが入る
 

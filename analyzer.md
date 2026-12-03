@@ -1,0 +1,32 @@
+---
+layout: default
+title: フィッシュアナライザー（全話一覧）
+permalink: /analyzer/
+---
+
+<div class="lead">
+各地の海の水中で出会った魚を、ゲームの解析画面のような演出で「解析」するYouTubeショート動画シリーズ「FISH ANALYZER」の全話一覧です。第1話から順に並べています。あいうえお順さくいんからも探せます。
+</div>
+
+## あいうえお順さくいん
+
+<div class="lead">
+{% assign sorted = site.data.episodes | sort: "name" %}
+{% for ep in sorted %}<a href="{{ '/analyzer/ep' | append: ep.no | append: '/' | relative_url }}">{{ ep.name }}（第{{ ep.no }}話）</a>{% unless forloop.last %} ／ {% endunless %}{% endfor %}
+</div>
+
+## 全話一覧（第1話から）
+
+<div class="grid">
+{% for ep in site.data.episodes %}
+  <article class="card">
+    {% if ep.image %}<a href="{{ '/analyzer/ep' | append: ep.no | append: '/' | relative_url }}"><img src="{{ ep.image | relative_url }}" alt="{{ ep.name }}"></a>{% endif %}
+    <span class="no">第{{ ep.no }}話</span>{% if ep.note %} <span class="no special">{{ ep.note }}</span>{% endif %}
+    <h3>{{ ep.name }}</h3>
+    <p class="sci">{{ ep.scientific }}</p>
+    <span class="fam">{{ ep.family }}</span>
+    <p class="date">{{ ep.date }}</p>
+    <p class="links"><a href="{{ '/analyzer/ep' | append: ep.no | append: '/' | relative_url }}">解析ページを見る</a></p>
+  </article>
+{% endfor %}
+</div>
