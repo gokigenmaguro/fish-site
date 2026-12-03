@@ -2,7 +2,7 @@
 layout: episode
 title: 第9話 タテジマキンチャクダイ
 permalink: /analyzer/ep9/
-no: 9
+num: 9
 name: タテジマキンチャクダイ
 scientific: Pomacanthus imperator
 family: キンチャクダイ科

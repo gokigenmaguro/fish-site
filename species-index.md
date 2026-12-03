@@ -15,7 +15,7 @@ permalink: /species/
 {% for sp in sorted %}
   <article class="card sq">
     {% if sp.image %}<img src="{{ sp.image | relative_url }}" alt="{{ sp.name }}">{% endif %}
-    <span class="no">Fish No.{{ sp.no }}</span>
+    <span class="num">Fish No.{{ sp.num }}</span>
     <h3>{{ sp.name }}</h3>
     <p class="sci">{{ sp.scientific }}</p>
     <span class="fam">{{ sp.family }}</span>
@@ -35,7 +35,7 @@ permalink: /species/
 {% for sp in items %}
   <article class="card sq">
     {% if sp.image %}<img src="{{ sp.image | relative_url }}" alt="{{ sp.name }}">{% endif %}
-    <span class="no">Fish No.{{ sp.no }}</span>
+    <span class="num">Fish No.{{ sp.num }}</span>
     <h3>{{ sp.name }}</h3>
     <p class="sci">{{ sp.scientific }}</p>
     <span class="fam">{{ sp.family }}</span>

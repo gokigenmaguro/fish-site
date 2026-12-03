@@ -2,7 +2,7 @@
 layout: episode
 title: 第7話 ノコギリダイ
 permalink: /analyzer/ep7/
-no: 7
+num: 7
 name: ノコギリダイ
 scientific: Gnathodentex aureolineatus
 family: フエフキダイ科

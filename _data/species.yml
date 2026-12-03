@@ -1,5 +1,5 @@
 # 釣魚図鑑（Instagram）の魚種データ。スプレッドシート「釣魚図鑑データ」から生成（2026-12-03）
-- no: 1
+- num: 1
   name: サワラ
   scientific: Scomberomorus niphonius
   classification: スズキ目 サバ科 サワラ属
@@ -10,7 +10,7 @@
   latest_date: 2018-10-08
   image: /assets/species/fish-1/01.jpg
   url: /species/fish-1.html
-- no: 2
+- num: 2
   name: カタクチイワシ
   scientific: Engraulis japonicus
   classification: ニシン目 カタクチイワシ科 カタクチイワシ属
@@ -21,7 +21,7 @@
   latest_date: 2018-10-08
   image: /assets/species/fish-2/01.jpg
   url: /species/fish-2.html
-- no: 3
+- num: 3
   name: ゴマサバ
   scientific: Scomber australasicus
   classification: スズキ目 サバ科 サバ属
@@ -32,7 +32,7 @@
   latest_date: 2018-10-09
   image: /assets/species/fish-3/01.jpg
   url: /species/fish-3.html
-- no: 4
+- num: 4
   name: ショウサイフグ
   scientific: Takifugu snyderi
   classification: フグ目 フグ科 トラフグ属
@@ -43,7 +43,7 @@
   latest_date: 2018-10-11
   image: /assets/species/fish-4/01.jpg
   url: /species/fish-4.html
-- no: 5
+- num: 5
   name: トラフグ
   scientific: Takifugu rubripes
   classification: フグ目 フグ科 トラフグ属
@@ -54,7 +54,7 @@
   latest_date: 2018-10-12
   image: /assets/species/fish-5/01.jpg
   url: /species/fish-5.html
-- no: 6
+- num: 6
   name: カサゴ
   scientific: Sebastiscus marmoratus
   classification: スズキ目 メバル科 カサゴ属
@@ -65,7 +65,7 @@
   latest_date: 2021-02-16
   image: /assets/species/fish-6/01.jpg
   url: /species/fish-6.html
-- no: 7
+- num: 7
   name: カワハギ
   scientific: Stephanolepis cirrhifer
   classification: フグ目 カワハギ科 カワハギ属
@@ -76,7 +76,7 @@
   latest_date: 2018-10-13
   image: /assets/species/fish-7/01.jpg
   url: /species/fish-7.html
-- no: 8
+- num: 8
   name: オキエソ
   scientific: Trachinocephalus myops
   classification: ヒメ目 エソ科 オキエソ属
@@ -87,7 +87,7 @@
   latest_date: 2020-12-17
   image: /assets/species/fish-8/01.jpg
   url: /species/fish-8.html
-- no: 9
+- num: 9
   name: シイラ
   scientific: Coryphaena hippurus
   classification: スズキ目 シイラ科 シイラ属
@@ -98,7 +98,7 @@
   latest_date: 2018-10-15
   image: /assets/species/fish-9/01.jpg
   url: /species/fish-9.html
-- no: 10
+- num: 10
   name: マトウダイ
   scientific: Zeus faber
   classification: マトウダイ目 マトウダイ科 マトウダイ属
@@ -109,7 +109,7 @@
   latest_date: 2018-10-25
   image: /assets/species/fish-10/01.jpg
   url: /species/fish-10.html
-- no: 11
+- num: 11
   name: クロソイ
   scientific: Sebastes schlegelii
   classification: スズキ目 メバル科 メバル属
@@ -120,7 +120,7 @@
   latest_date: 2018-10-30
   image: /assets/species/fish-11/01.jpg
   url: /species/fish-11.html
-- no: 12
+- num: 12
   name: ムラソイ
   scientific: Sebastes pachycephalus
   classification: スズキ目 メバル科 メバル属
@@ -131,7 +131,7 @@
   latest_date: 2020-10-26
   image: /assets/species/fish-12/01.jpg
   url: /species/fish-12.html
-- no: 13
+- num: 13
   name: エゾメバル
   scientific: Sebastes taczanowskii
   classification: スズキ目 メバル科 メバル属
@@ -142,7 +142,7 @@
   latest_date: 2018-11-02
   image: /assets/species/fish-13/01.jpg
   url: /species/fish-13.html
-- no: 14
+- num: 14
   name: ヒラメ
   scientific: Paralichthys olivaceus
   classification: カレイ目 ヒラメ科 ヒラメ属
@@ -153,7 +153,7 @@
   latest_date: 2023-10-21
   image: /assets/species/fish-14/01.jpg
   url: /species/fish-14.html
-- no: 15
+- num: 15
   name: アイナメ
   scientific: Hexagrammos otakii
   classification: スズキ目 アイナメ科 アイナメ属
@@ -164,7 +164,7 @@
   latest_date: 2018-11-09
   image: /assets/species/fish-15/01.jpg
   url: /species/fish-15.html
-- no: 16
+- num: 16
   name: オウゴンムラソイ
   scientific: Sebastes pachycephalus
   classification: スズキ目 メバル科 メバル属
@@ -175,7 +175,7 @@
   latest_date: 2021-08-03
   image: /assets/species/fish-16/01.jpg
   url: /species/fish-16.html
-- no: 17
+- num: 17
   name: ホウボウ
   scientific: Chelidonichthys spinosus
   classification: スズキ目 ホウボウ科 ホウボウ属
@@ -186,7 +186,7 @@
   latest_date: 2022-10-12
   image: /assets/species/fish-17/01.jpg
   url: /species/fish-17.html
-- no: 18
+- num: 18
   name: ナンヨウカイワリ
   scientific: Carangoides orthogrammus
   classification: スズキ目 アジ科 ヨロイアジ属
@@ -197,7 +197,7 @@
   latest_date: 2018-11-24
   image: /assets/species/fish-18/01.jpg
   url: /species/fish-18.html
-- no: 19
+- num: 19
   name: マハタ
   scientific: Hyporthodus septemfasciatus
   classification: スズキ目 ハタ科 マハタ属
@@ -208,7 +208,7 @@
   latest_date: 2018-12-19
   image: /assets/species/fish-19/01.jpg
   url: /species/fish-19.html
-- no: 20
+- num: 20
   name: マエソ
   scientific: Saurida wanieso
   classification: ヒメ目 エソ科 マエソ属
@@ -219,7 +219,7 @@
   latest_date: 2018-12-21
   image: /assets/species/fish-20/01.jpg
   url: /species/fish-20.html
-- no: 21
+- num: 21
   name: シロサバフグ
   scientific: Lagocephalus spadiceus
   classification: フグ目 フグ科 サバフグ属
@@ -230,7 +230,7 @@
   latest_date: 2021-10-18
   image: /assets/species/fish-21/01.jpg
   url: /species/fish-21.html
-- no: 22
+- num: 22
   name: カンパチ
   scientific: Seriola dumerili
   classification: スズキ目 アジ科 ブリ属
@@ -241,7 +241,7 @@
   latest_date: 2018-12-25
   image: /assets/species/fish-22/01.jpg
   url: /species/fish-22.html
-- no: 23
+- num: 23
   name: コノシロ
   scientific: Konosirus punctatus
   classification: ニシン目 ニシン科 コノシロ属
@@ -252,7 +252,7 @@
   latest_date: 2018-12-28
   image: /assets/species/fish-23/01.jpg
   url: /species/fish-23.html
-- no: 24
+- num: 24
   name: アオハタ
   scientific: Epinephelus awoara
   classification: スズキ目 ハタ科 エピネフェルス属
@@ -263,7 +263,7 @@
   latest_date: 2019-04-11
   image: /assets/species/fish-24/01.jpg
   url: /species/fish-24.html
-- no: 25
+- num: 25
   name: アカエソ
   scientific: Synodus ulae
   classification: ヒメ目 エソ科 アカエソ属
@@ -274,7 +274,7 @@
   latest_date: 2019-02-15
   image: /assets/species/fish-25/01.jpg
   url: /species/fish-25.html
-- no: 26
+- num: 26
   name: ゴンズイ
   scientific: Plotosus lineatus
   classification: ナマズ目 ゴンズイ科 ゴンズイ属
@@ -285,7 +285,7 @@
   latest_date: 2019-02-16
   image: /assets/species/fish-26/01.jpg
   url: /species/fish-26.html
-- no: 27
+- num: 27
   name: マダラ
   scientific: Gadus macrocephalus
   classification: タラ目 タラ科 マダラ属
@@ -296,7 +296,7 @@
   latest_date: 2019-05-02
   image: /assets/species/fish-27/01.jpg
   url: /species/fish-27.html
-- no: 28
+- num: 28
   name: マダイ
   scientific: Pagrus major
   classification: スズキ目 マダイ科 マダイ属
@@ -307,7 +307,7 @@
   latest_date: 2023-02-09
   image: /assets/species/fish-28/01.jpg
   url: /species/fish-28.html
-- no: 29
+- num: 29
   name: アカハタ
   scientific: Epinephelus fasciatus
   classification: ススキ目 ハタ科 エピネフェルス属
@@ -318,7 +318,7 @@
   latest_date: 2020-10-22
   image: /assets/species/fish-29/01.jpg
   url: /species/fish-29.html
-- no: 30
+- num: 30
   name: カマスサワラ
   scientific: Acanthocybium solandri
   classification: スズキ目 サバ科 カマスサワラ属
@@ -329,7 +329,7 @@
   latest_date: 2020-06-14
   image: /assets/species/fish-30/01.jpg
   url: /species/fish-30.html
-- no: 31
+- num: 31
   name: マルソウダ
   scientific: Auxis rochei
   classification: スズキ目 サバ科 ソウダガツオ属
@@ -340,7 +340,7 @@
   latest_date: 2019-09-26
   image: /assets/species/fish-31/01.jpg
   url: /species/fish-31.html
-- no: 32
+- num: 32
   name: メイチダイ
   scientific: Gymnocranius griseus
   classification: スズキ目 フエフキダイ科 メイチダイ属
@@ -351,7 +351,7 @@
   latest_date: 2019-11-13
   image: /assets/species/fish-32/01.jpg
   url: /species/fish-32.html
-- no: 33
+- num: 33
   name: タマガシラ
   scientific: Scolopsis bimaculata
   classification: スズキ目 イトヨリダイ科 タマガシラ属
@@ -362,7 +362,7 @@
   latest_date: 2019-11-22
   image: /assets/species/fish-33/01.jpg
   url: /species/fish-33.html
-- no: 34
+- num: 34
   name: トラギス
   scientific: Parapercis pulchella
   classification: スズキ目 トラギス科 トラギス属
@@ -373,7 +373,7 @@
   latest_date: 2019-11-23
   image: /assets/species/fish-34/01.jpg
   url: /species/fish-34.html
-- no: 35
+- num: 35
   name: イシガキダイ
   scientific: Oplegnathus punctatus
   classification: スズキ目 イシダイ科 イシダイ属
@@ -384,7 +384,7 @@
   latest_date: 2019-12-26
   image: /assets/species/fish-35/01.jpg
   url: /species/fish-35.html
-- no: 36
+- num: 36
   name: マハタモドキ
   scientific: Hyporthodus octofasciatus
   classification: スズキ目 ハタ科 ヒポルソドゥス属
@@ -395,7 +395,7 @@
   latest_date: 2020-12-07
   image: /assets/species/fish-36/01.jpg
   url: /species/fish-36.html
-- no: 37
+- num: 37
   name: ユメカサゴ
   scientific: Helicolenus hilgendorfi
   classification: スズキ目 メバル科 ユメカサゴ属
@@ -406,7 +406,7 @@
   latest_date: 2020-01-20
   image: /assets/species/fish-37/01.jpg
   url: /species/fish-37.html
-- no: 38
+- num: 38
   name: シロメバル
   scientific: Sebastes cheni
   classification: スズキ目 メバル科 メバル属
@@ -417,7 +417,7 @@
   latest_date: 2020-01-24
   image: /assets/species/fish-38/01.jpg
   url: /species/fish-38.html
-- no: 39
+- num: 39
   name: ブリ
   scientific: Seriola quinqueradiata
   classification: スズキ目 アジ科 ブリ属
@@ -428,7 +428,7 @@
   latest_date: 2023-08-07
   image: /assets/species/fish-39/01.jpg
   url: /species/fish-39.html
-- no: 40
+- num: 40
   name: クロメバル
   scientific: Sebastes ventricosus
   classification: スズキ目 メバル科 メバル属
@@ -439,7 +439,7 @@
   latest_date: 2020-02-19
   image: /assets/species/fish-40/01.jpg
   url: /species/fish-40.html
-- no: 41
+- num: 41
   name: ヤマトカマス
   scientific: Sphyraena japonica
   classification: スズキ目 カマス科 カマス属
@@ -450,7 +450,7 @@
   latest_date: 2020-02-25
   image: /assets/species/fish-41/01.jpg
   url: /species/fish-41.html
-- no: 42
+- num: 42
   name: サヨリ
   scientific: Hyporhamphus sajori
   classification: ダツ目 サヨリ科 サヨリ属
@@ -461,7 +461,7 @@
   latest_date: 2020-04-19
   image: /assets/species/fish-42/01.jpg
   url: /species/fish-42.html
-- no: 43
+- num: 43
   name: テリエビス
   scientific: Sargocentron ittodai
   classification: キンメダイ目 イットウダイ科 イットウダイ属
@@ -472,7 +472,7 @@
   latest_date: 2020-04-21
   image: /assets/species/fish-43/01.jpg
   url: /species/fish-43.html
-- no: 44
+- num: 44
   name: コトヒキ
   scientific: Terapon jarbua
   classification: スズキ目 シマイサキ科 コトヒキ属
@@ -483,7 +483,7 @@
   latest_date: 2020-10-14
   image: /assets/species/fish-44/01.jpg
   url: /species/fish-44.html
-- no: 45
+- num: 45
   name: タチウオ
   scientific: Trichiurus lepturus
   classification: スズキ目 タチウオ科 タチウオ属
@@ -494,7 +494,7 @@
   latest_date: 2026-08-29
   image: /assets/species/fish-45/01.jpg
   url: /species/fish-45.html
-- no: 46
+- num: 46
   name: マサバ
   scientific: Scomber japonicus
   classification: スズキ目 サバ科 サバ属
@@ -505,7 +505,7 @@
   latest_date: 2020-06-01
   image: /assets/species/fish-46/01.jpg
   url: /species/fish-46.html
-- no: 47
+- num: 47
   name: シマアジ
   scientific: Pseudocaranx dentex
   classification: スズキ目 アジ科 シマアジ属
@@ -516,7 +516,7 @@
   latest_date: 2020-06-09
   image: /assets/species/fish-47/01.jpg
   url: /species/fish-47.html
-- no: 48
+- num: 48
   name: チゴダラ
   scientific: Physiculus maximowiczi
   classification: タラ目 チゴダラ科 チゴダラ属
@@ -527,7 +527,7 @@
   latest_date: 2020-06-11
   image: /assets/species/fish-48/01.jpg
   url: /species/fish-48.html
-- no: 49
+- num: 49
   name: キツネメバル
   scientific: Sebastes vulpes
   classification: スズキ目 メバル科 メバル属
@@ -538,7 +538,7 @@
   latest_date: 2020-07-27
   image: /assets/species/fish-49/01.jpg
   url: /species/fish-49.html
-- no: 50
+- num: 50
   name: ホウセキキントキ
   scientific: Cookeolus japonicus
   classification: スズキ目 キントキダイ科 キントキダイ属
@@ -549,7 +549,7 @@
   latest_date: 2020-07-31
   image: /assets/species/fish-50/01.jpg
   url: /species/fish-50.html
-- no: 51
+- num: 51
   name: クロダイ
   scientific: Acanthopagrus schlegelii
   classification: スズキ目 タイ科 クロダイ属
@@ -560,7 +560,7 @@
   latest_date: 2023-09-30
   image: /assets/species/fish-51/01.jpg
   url: /species/fish-51.html
-- no: 52
+- num: 52
   name: マゴチ
   scientific: Platycephalus sp.
   classification: カサゴ目 コチ科 コチ属
@@ -571,7 +571,7 @@
   latest_date: 2022-09-12
   image: /assets/species/fish-52/01.jpg
   url: /species/fish-52.html
-- no: 53
+- num: 53
   name: ダイナンウミヘビ
   scientific: Ophisurus macrorhynchos
   classification: ウナギ目 ウミヘビ科 ダイナンウミヘビ属
@@ -582,7 +582,7 @@
   latest_date: 2020-08-31
   image: /assets/species/fish-53/01.jpg
   url: /species/fish-53.html
-- no: 54
+- num: 54
   name: マアジ
   scientific: Trachurus japonicus
   classification: スズキ目 アジ科 マアジ属
@@ -593,7 +593,7 @@
   latest_date: 2021-10-14
   image: /assets/species/fish-54/01.jpg
   url: /species/fish-54.html
-- no: 55
+- num: 55
   name: アカメバル
   scientific: Sebastes inermis
   classification: スズキ目 メバル科 メバル属
@@ -604,7 +604,7 @@
   latest_date: 2020-09-12
   image: /assets/species/fish-55/01.jpg
   url: /species/fish-55.html
-- no: 56
+- num: 56
   name: マハゼ
   scientific: Acanthogobius flavimanus
   classification: スズキ目 ハゼ科 マハゼ属
@@ -615,7 +615,7 @@
   latest_date: 2020-10-16
   image: /assets/species/fish-56/01.jpg
   url: /species/fish-56.html
-- no: 57
+- num: 57
   name: イトフエフキ
   scientific: Lethrinus genivittatus
   classification: スズキ目 フエフキダイ科 フエフキダイ属
@@ -626,7 +626,7 @@
   latest_date: 2020-11-07
   image: /assets/species/fish-57/01.jpg
   url: /species/fish-57.html
-- no: 58
+- num: 58
   name: ソコイトヨリ
   scientific: Nemipterus bathybius
   classification: スズキ目 イトヨリダイ科 イトヨリダイ属
@@ -637,7 +637,7 @@
   latest_date: 2020-11-09
   image: /assets/species/fish-58/01.jpg
   url: /species/fish-58.html
-- no: 59
+- num: 59
   name: オオモンハタ
   scientific: Epinephelus areolatus
   classification: スズキ目 ハタ科 エピネフェルス属
@@ -648,7 +648,7 @@
   latest_date: 2020-11-18
   image: /assets/species/fish-59/01.jpg
   url: /species/fish-59.html
-- no: 60
+- num: 60
   name: ムツ
   scientific: Scombrops boops
   classification: スズキ目 ムツ科 ムツ属
@@ -659,7 +659,7 @@
   latest_date: 2021-02-10
   image: /assets/species/fish-60/01.jpg
   url: /species/fish-60.html
-- no: 61
+- num: 61
   name: サクラダイ
   scientific: Sacura margaritacea
   classification: スズキ目 ハタ科 サクラダイ属
@@ -670,7 +670,7 @@
   latest_date: 2021-04-21
   image: /assets/species/fish-61/01.jpg
   url: /species/fish-61.html
-- no: 62
+- num: 62
   name: ムシガレイ
   scientific: Eopsetta grigorjewi
   classification: カレイ目 カレイ科 ムシガレイ属
@@ -681,7 +681,7 @@
   latest_date: 2021-05-10
   image: /assets/species/fish-62/01.jpg
   url: /species/fish-62.html
-- no: 63
+- num: 63
   name: キダイ
   scientific: Dentex hypselosomus
   classification: スズキ目 タイ科 キダイ属
@@ -692,7 +692,7 @@
   latest_date: 2022-09-15
   image: /assets/species/fish-63/01.jpg
   url: /species/fish-63.html
-- no: 64
+- num: 64
   name: アカカマス
   scientific: Sphyraena pinguis
   classification: スズキ目 カマス科 カマス属
@@ -703,7 +703,7 @@
   latest_date: 2021-10-07
   image: /assets/species/fish-64/01.jpg
   url: /species/fish-64.html
-- no: 65
+- num: 65
   name: スズキ
   scientific: Lateolabrax japonicus
   classification: スズキ目 スズキ科 スズキ属
@@ -714,7 +714,7 @@
   latest_date: 2023-01-27
   image: /assets/species/fish-65/01.jpg
   url: /species/fish-65.html
-- no: 66
+- num: 66
   name: イトヨリダイ
   scientific: Nemipterus japonicus
   classification: スズキ目 イトヨリダイ科 イトヨリダイ属
@@ -725,7 +725,7 @@
   latest_date: 2022-11-01
   image: /assets/species/fish-66/01.jpg
   url: /species/fish-66.html
-- no: 67
+- num: 67
   name: ホウセキハタ
   scientific: Epinephelus chlorostigma
   classification: スズキ目 ハタ科 エピネフェルス属
@@ -736,7 +736,7 @@
   latest_date: 2022-06-29
   image: /assets/species/fish-67/01.jpg
   url: /species/fish-67.html
-- no: 68
+- num: 68
   name: アイカジカ
   scientific: Gymnocanthus intermedius
   classification: スズキ目 カジカ科 ツマグロカジカ属
@@ -747,7 +747,7 @@
   latest_date: 2022-08-01
   image: /assets/species/fish-68/01.jpg
   url: /species/fish-68.html
-- no: 69
+- num: 69
   name: テンジクタチ
   scientific: Trichiurus sp. 2
   classification: スズキ目 タチウオ科 タチウオ属
@@ -758,7 +758,7 @@
   latest_date: 2023-09-28
   image: /assets/species/fish-69/01.jpg
   url: /species/fish-69.html
-- no: 70
+- num: 70
   name: クロタチカマス
   scientific: Gempylus serpens
   classification: スズキ目 クロタチカマス科 クロタチカマス属
@@ -769,7 +769,7 @@
   latest_date: 2022-10-04
   image: /assets/species/fish-70/01.jpg
   url: /species/fish-70.html
-- no: 71
+- num: 71
   name: アオリイカ
   scientific: Sepioteuthis sp.
   classification: ツツイカ目 ヤリイカ科 アオリイカ属
@@ -780,7 +780,7 @@
   latest_date: 2023-04-07
   image: /assets/species/fish-71/01.jpg
   url: /species/fish-71.html
-- no: 72
+- num: 72
   name: ニラミアマダイ
   scientific: Opistognathus iyonis
   classification: スズキ目 アゴアマダイ科 アゴアマダイ属
@@ -791,7 +791,7 @@
   latest_date: 2022-12-21
   image: /assets/species/fish-72/01.jpg
   url: /species/fish-72.html
-- no: 73
+- num: 73
   name: アカイカ
   scientific: Ommastrephes bartramii
   classification: ツツイカ目 アカイカ科 アカイカ属
@@ -802,7 +802,7 @@
   latest_date: 2023-03-20
   image: /assets/species/fish-73/01.jpg
   url: /species/fish-73.html
-- no: 74
+- num: 74
   name: マルアジ
   scientific: Decapterus maruadsi
   classification: スズキ目 アジ科 ムロアジ属
@@ -813,7 +813,7 @@
   latest_date: 2023-04-02
   image: /assets/species/fish-74/01.jpg
   url: /species/fish-74.html
-- no: 75
+- num: 75
   name: メアジ
   scientific: Selar crumenophthalmus
   classification: スズキ目 アジ科 メアジ属
@@ -824,7 +824,7 @@
   latest_date: 2023-04-10
   image: /assets/species/fish-75/01.jpg
   url: /species/fish-75.html
-- no: 76
+- num: 76
   name: ホッケ
   scientific: Pleurogrammus azonus
   classification: スズキ目 アイナメ科 ホッケ属
@@ -835,7 +835,7 @@
   latest_date: 2023-04-24
   image: /assets/species/fish-76/01.jpg
   url: /species/fish-76.html
-- no: 77
+- num: 77
   name: バラハタ
   scientific: Variola louti
   classification: スズキ目 ハタ科 バラハタ属
@@ -847,7 +847,7 @@
   image: /assets/species/fish-77/01.jpg
   url: /species/fish-77.html
   analyzer: 14
-- no: 78
+- num: 78
   name: カンモンハタ
   scientific: Epinephelus merra
   classification: スズキ目 ハタ科 アカハタ属
@@ -858,7 +858,7 @@
   latest_date: 2023-06-18
   image: /assets/species/fish-78/01.jpg
   url: /species/fish-78.html
-- no: 79
+- num: 79
   name: テンジクダツ
   scientific: Tylosurus acus melanotus
   classification: ダツ目 ダツ科 テンジクダツ属
@@ -869,7 +869,7 @@
   latest_date: 2023-06-27
   image: /assets/species/fish-79/01.jpg
   url: /species/fish-79.html
-- no: 80
+- num: 80
   name: キヌベラ
   scientific: Thalassoma cupido
   classification: スズキ目 ベラ科 ニシキベラ属
@@ -880,7 +880,7 @@
   latest_date: 2023-06-29
   image: /assets/species/fish-80/01.jpg
   url: /species/fish-80.html
-- no: 81
+- num: 81
   name: フエフキダイ
   scientific: Lethrinus haematopterus
   classification: スズキ目 フエフキダイ科 フエフキダイ属
@@ -891,7 +891,7 @@
   latest_date: 2023-07-23
   image: /assets/species/fish-81/01.jpg
   url: /species/fish-81.html
-- no: 82
+- num: 82
   name: ホシササノハベラ
   scientific: Pseudolabrus sieboldi
   classification: スズキ目 ベラ科 ササノハベラ属
@@ -902,7 +902,7 @@
   latest_date: 2023-08-15
   image: /assets/species/fish-82/01.jpg
   url: /species/fish-82.html
-- no: 83
+- num: 83
   name: キュウセン
   scientific: Halichoeres poecilopterus
   classification: スズキ目 ベラ科 キュウセン属
@@ -913,7 +913,7 @@
   latest_date: 2023-08-16
   image: /assets/species/fish-83/01.jpg
   url: /species/fish-83.html
-- no: 84
+- num: 84
   name: ワニエソ
   scientific: Saurida wanieso
   classification: ヒメ目 エソ科 マエソ属
@@ -924,7 +924,7 @@
   latest_date: 2023-08-18
   image: /assets/species/fish-84/01.jpg
   url: /species/fish-84.html
-- no: 85
+- num: 85
   name: ケンサキイカ
   scientific: Uroteuthis edulis
   classification: ツツイカ目 ヤリイカ科 ケンサキイカ属
@@ -935,7 +935,7 @@
   latest_date: 2023-08-21
   image: /assets/species/fish-85/01.jpg
   url: /species/fish-85.html
-- no: 86
+- num: 86
   name: ハモ
   scientific: Muraenesox cinereus
   classification: ウナギ目 ハモ科 ハモ属
@@ -946,7 +946,7 @@
   latest_date: 2023-08-30
   image: /assets/species/fish-86/01.jpg
   url: /species/fish-86.html
-- no: 87
+- num: 87
   name: シロシュモクザメ
   scientific: Sphyrna zygaena
   classification: メジロザメ目 シュモクザメ科 シュモクザメ属
@@ -957,7 +957,7 @@
   latest_date: 2023-10-20
   image: /assets/species/fish-87/01.jpg
   url: /species/fish-87.html
-- no: 88
+- num: 88
   name: キチヌ
   scientific: Acanthopagrus latus
   classification: スズキ目 タイ科 クロダイ属

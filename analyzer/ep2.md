@@ -2,7 +2,7 @@
 layout: episode
 title: 第2話 ツノダシ
 permalink: /analyzer/ep2/
-no: 2
+num: 2
 name: ツノダシ
 scientific: Zanclus cornutus
 family: ツノダシ科

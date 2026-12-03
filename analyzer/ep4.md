@@ -2,7 +2,7 @@
 layout: episode
 title: 第4話 スジクロハギ
 permalink: /analyzer/ep4/
-no: 4
+num: 4
 name: スジクロハギ
 scientific: Acanthurus leucopareius
 family: ニザダイ科

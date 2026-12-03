@@ -2,7 +2,7 @@
 layout: episode
 title: 第1話 ホウライヒメジ
 permalink: /analyzer/ep1/
-no: 1
+num: 1
 name: ホウライヒメジ
 scientific: Parupeneus ciliatus
 family: ヒメジ科

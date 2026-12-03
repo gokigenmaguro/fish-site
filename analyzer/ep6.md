@@ -2,7 +2,7 @@
 layout: episode
 title: 第6話 アジアコショウダイ幼魚
 permalink: /analyzer/ep6/
-no: 6
+num: 6
 name: アジアコショウダイ幼魚
 scientific: Plectorhinchus picus
 family: イサキ科

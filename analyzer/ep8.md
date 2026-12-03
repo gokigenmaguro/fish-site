@@ -2,7 +2,7 @@
 layout: episode
 title: 第8話 マダラハタ
 permalink: /analyzer/ep8/
-no: 8
+num: 8
 name: マダラハタ
 scientific: Epinephelus polyphekadion
 family: ハタ科

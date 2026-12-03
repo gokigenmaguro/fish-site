@@ -27,11 +27,11 @@ hero: true
 ## 釣魚図鑑（新着）
 
 <div class="grid">
-{% assign recent = site.data.species | sort: "no" | reverse %}
+{% assign recent = site.data.species | sort: "num" | reverse %}
 {% for sp in recent limit:8 %}
   <article class="card sq">
     {% if sp.image %}<img src="{{ sp.image | relative_url }}" alt="{{ sp.name }}">{% endif %}
-    <span class="no">Fish No.{{ sp.no }}</span>
+    <span class="num">Fish No.{{ sp.num }}</span>
     <h3>{{ sp.name }}</h3>
     <p class="sci">{{ sp.scientific }}</p>
     <span class="fam">{{ sp.family }}</span>
@@ -49,13 +49,13 @@ hero: true
 {% assign eps = site.data.episodes | reverse %}
 {% for ep in eps limit:8 %}
   <article class="card">
-    {% if ep.image %}<a href="{{ '/analyzer/ep' | append: ep.no | append: '/' | relative_url }}"><img src="{{ ep.image | relative_url }}" alt="{{ ep.name }}"></a>{% endif %}
-    <span class="no">第{{ ep.no }}話</span>{% if ep.note %} <span class="no special">{{ ep.note }}</span>{% endif %}
+    {% if ep.image %}<a href="{{ '/analyzer/ep' | append: ep.num | append: '/' | relative_url }}"><img src="{{ ep.image | relative_url }}" alt="{{ ep.name }}"></a>{% endif %}
+    <span class="num">第{{ ep.num }}話</span>{% if ep.note %} <span class="num special">{{ ep.note }}</span>{% endif %}
     <h3>{{ ep.name }}</h3>
     <p class="sci">{{ ep.scientific }}</p>
     <span class="fam">{{ ep.family }}</span>
     <p class="date">{{ ep.date }}</p>
-    <p class="links"><a href="{{ '/analyzer/ep' | append: ep.no | append: '/' | relative_url }}">解析ページを見る</a></p>
+    <p class="links"><a href="{{ '/analyzer/ep' | append: ep.num | append: '/' | relative_url }}">解析ページを見る</a></p>
   </article>
   {% if forloop.index == 6 %}
   <article class="card ad-card">

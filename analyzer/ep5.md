@@ -2,7 +2,7 @@
 layout: episode
 title: 第5話 ハクセイハギ
 permalink: /analyzer/ep5/
-no: 5
+num: 5
 name: ハクセイハギ
 scientific: Cantherhines dumerilii
 family: カワハギ科

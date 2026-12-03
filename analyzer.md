@@ -12,7 +12,7 @@ permalink: /analyzer/
 
 <div class="lead">
 {% assign sorted = site.data.episodes | sort: "name" %}
-{% for ep in sorted %}<a href="{{ '/analyzer/ep' | append: ep.no | append: '/' | relative_url }}">{{ ep.name }}（第{{ ep.no }}話）</a>{% unless forloop.last %} ／ {% endunless %}{% endfor %}
+{% for ep in sorted %}<a href="{{ '/analyzer/ep' | append: ep.num | append: '/' | relative_url }}">{{ ep.name }}（第{{ ep.num }}話）</a>{% unless forloop.last %} ／ {% endunless %}{% endfor %}
 </div>
 
 ## 全話一覧（第1話から）
@@ -20,13 +20,13 @@ permalink: /analyzer/
 <div class="grid">
 {% for ep in site.data.episodes %}
   <article class="card">
-    {% if ep.image %}<a href="{{ '/analyzer/ep' | append: ep.no | append: '/' | relative_url }}"><img src="{{ ep.image | relative_url }}" alt="{{ ep.name }}"></a>{% endif %}
-    <span class="no">第{{ ep.no }}話</span>{% if ep.note %} <span class="no special">{{ ep.note }}</span>{% endif %}
+    {% if ep.image %}<a href="{{ '/analyzer/ep' | append: ep.num | append: '/' | relative_url }}"><img src="{{ ep.image | relative_url }}" alt="{{ ep.name }}"></a>{% endif %}
+    <span class="num">第{{ ep.num }}話</span>{% if ep.note %} <span class="num special">{{ ep.note }}</span>{% endif %}
     <h3>{{ ep.name }}</h3>
     <p class="sci">{{ ep.scientific }}</p>
     <span class="fam">{{ ep.family }}</span>
     <p class="date">{{ ep.date }}</p>
-    <p class="links"><a href="{{ '/analyzer/ep' | append: ep.no | append: '/' | relative_url }}">解析ページを見る</a></p>
+    <p class="links"><a href="{{ '/analyzer/ep' | append: ep.num | append: '/' | relative_url }}">解析ページを見る</a></p>
   </article>
 {% endfor %}
 </div>

@@ -2,7 +2,7 @@
 layout: episode
 title: 第3話 ミナミイソスズメダイ
 permalink: /analyzer/ep3/
-no: 3
+num: 3
 name: ミナミイソスズメダイ
 scientific: Pomacentrus sp.
 family: スズメダイ科
