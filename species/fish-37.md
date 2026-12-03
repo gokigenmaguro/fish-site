@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ユメカサゴ
-no: 37
+num: 37
 name: ユメカサゴ
 scientific: Helicolenus hilgendorfi
 classification: スズキ目 メバル科 ユメカサゴ属

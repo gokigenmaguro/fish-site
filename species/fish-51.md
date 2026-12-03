@@ -1,7 +1,7 @@
 ---
 layout: species
 title: クロダイ
-no: 51
+num: 51
 name: クロダイ
 scientific: Acanthopagrus schlegelii
 classification: スズキ目 タイ科 クロダイ属

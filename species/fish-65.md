@@ -1,7 +1,7 @@
 ---
 layout: species
 title: スズキ
-no: 65
+num: 65
 name: スズキ
 scientific: Lateolabrax japonicus
 classification: スズキ目 スズキ科 スズキ属

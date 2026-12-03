@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ニラミアマダイ
-no: 72
+num: 72
 name: ニラミアマダイ
 scientific: Opistognathus iyonis
 classification: スズキ目 アゴアマダイ科 アゴアマダイ属

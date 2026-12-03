@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ダイナンウミヘビ
-no: 53
+num: 53
 name: ダイナンウミヘビ
 scientific: Ophisurus macrorhynchos
 classification: ウナギ目 ウミヘビ科 ダイナンウミヘビ属

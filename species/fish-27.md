@@ -1,7 +1,7 @@
 ---
 layout: species
 title: マダラ
-no: 27
+num: 27
 name: マダラ
 scientific: Gadus macrocephalus
 classification: タラ目 タラ科 マダラ属

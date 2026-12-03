@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ホウセキキントキ
-no: 50
+num: 50
 name: ホウセキキントキ
 scientific: Cookeolus japonicus
 classification: スズキ目 キントキダイ科 キントキダイ属

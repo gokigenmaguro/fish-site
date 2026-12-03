@@ -1,7 +1,7 @@
 ---
 layout: species
 title: メアジ
-no: 75
+num: 75
 name: メアジ
 scientific: Selar crumenophthalmus
 classification: スズキ目 アジ科 メアジ属

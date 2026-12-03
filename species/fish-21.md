@@ -1,7 +1,7 @@
 ---
 layout: species
 title: シロサバフグ
-no: 21
+num: 21
 name: シロサバフグ
 scientific: Lagocephalus spadiceus
 classification: フグ目 フグ科 サバフグ属

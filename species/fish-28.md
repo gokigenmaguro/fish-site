@@ -1,7 +1,7 @@
 ---
 layout: species
 title: マダイ
-no: 28
+num: 28
 name: マダイ
 scientific: Pagrus major
 classification: スズキ目 マダイ科 マダイ属

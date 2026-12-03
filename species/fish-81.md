@@ -1,7 +1,7 @@
 ---
 layout: species
 title: フエフキダイ
-no: 81
+num: 81
 name: フエフキダイ
 scientific: Lethrinus haematopterus
 classification: スズキ目 フエフキダイ科 フエフキダイ属

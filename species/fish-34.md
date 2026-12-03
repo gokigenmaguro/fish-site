@@ -1,7 +1,7 @@
 ---
 layout: species
 title: トラギス
-no: 34
+num: 34
 name: トラギス
 scientific: Parapercis pulchella
 classification: スズキ目 トラギス科 トラギス属

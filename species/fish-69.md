@@ -1,7 +1,7 @@
 ---
 layout: species
 title: テンジクタチ
-no: 69
+num: 69
 name: テンジクタチ
 scientific: Trichiurus sp. 2
 classification: スズキ目 タチウオ科 タチウオ属

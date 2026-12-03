@@ -1,7 +1,7 @@
 ---
 layout: species
 title: マトウダイ
-no: 10
+num: 10
 name: マトウダイ
 scientific: Zeus faber
 classification: マトウダイ目 マトウダイ科 マトウダイ属

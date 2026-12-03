@@ -1,7 +1,7 @@
 ---
 layout: species
 title: サクラダイ
-no: 61
+num: 61
 name: サクラダイ
 scientific: Sacura margaritacea
 classification: スズキ目 ハタ科 サクラダイ属

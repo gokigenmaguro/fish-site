@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ソコイトヨリ
-no: 58
+num: 58
 name: ソコイトヨリ
 scientific: Nemipterus bathybius
 classification: スズキ目 イトヨリダイ科 イトヨリダイ属

@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ホウセキハタ
-no: 67
+num: 67
 name: ホウセキハタ
 scientific: Epinephelus chlorostigma
 classification: スズキ目 ハタ科 エピネフェルス属

@@ -1,7 +1,7 @@
 ---
 layout: species
 title: マサバ
-no: 46
+num: 46
 name: マサバ
 scientific: Scomber japonicus
 classification: スズキ目 サバ科 サバ属

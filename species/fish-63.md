@@ -1,7 +1,7 @@
 ---
 layout: species
 title: キダイ
-no: 63
+num: 63
 name: キダイ
 scientific: Dentex hypselosomus
 classification: スズキ目 タイ科 キダイ属

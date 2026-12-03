@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ナンヨウカイワリ
-no: 18
+num: 18
 name: ナンヨウカイワリ
 scientific: Carangoides orthogrammus
 classification: スズキ目 アジ科 ヨロイアジ属

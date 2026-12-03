@@ -1,7 +1,7 @@
 ---
 layout: species
 title: オオモンハタ
-no: 59
+num: 59
 name: オオモンハタ
 scientific: Epinephelus areolatus
 classification: スズキ目 ハタ科 エピネフェルス属

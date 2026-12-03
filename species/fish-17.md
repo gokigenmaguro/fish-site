@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ホウボウ
-no: 17
+num: 17
 name: ホウボウ
 scientific: Chelidonichthys spinosus
 classification: スズキ目 ホウボウ科 ホウボウ属

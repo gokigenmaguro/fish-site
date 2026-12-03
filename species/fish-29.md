@@ -1,7 +1,7 @@
 ---
 layout: species
 title: アカハタ
-no: 29
+num: 29
 name: アカハタ
 scientific: Epinephelus fasciatus
 classification: ススキ目 ハタ科 エピネフェルス属

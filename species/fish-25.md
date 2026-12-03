@@ -1,7 +1,7 @@
 ---
 layout: species
 title: アカエソ
-no: 25
+num: 25
 name: アカエソ
 scientific: Synodus ulae
 classification: ヒメ目 エソ科 アカエソ属

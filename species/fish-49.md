@@ -1,7 +1,7 @@
 ---
 layout: species
 title: キツネメバル
-no: 49
+num: 49
 name: キツネメバル
 scientific: Sebastes vulpes
 classification: スズキ目 メバル科 メバル属

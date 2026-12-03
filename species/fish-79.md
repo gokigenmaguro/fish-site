@@ -1,7 +1,7 @@
 ---
 layout: species
 title: テンジクダツ
-no: 79
+num: 79
 name: テンジクダツ
 scientific: Tylosurus acus melanotus
 classification: ダツ目 ダツ科 テンジクダツ属

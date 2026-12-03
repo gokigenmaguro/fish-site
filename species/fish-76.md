@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ホッケ
-no: 76
+num: 76
 name: ホッケ
 scientific: Pleurogrammus azonus
 classification: スズキ目 アイナメ科 ホッケ属

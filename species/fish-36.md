@@ -1,7 +1,7 @@
 ---
 layout: species
 title: マハタモドキ
-no: 36
+num: 36
 name: マハタモドキ
 scientific: Hyporthodus octofasciatus
 classification: スズキ目 ハタ科 ヒポルソドゥス属

@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ホシササノハベラ
-no: 82
+num: 82
 name: ホシササノハベラ
 scientific: Pseudolabrus sieboldi
 classification: スズキ目 ベラ科 ササノハベラ属

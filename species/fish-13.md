@@ -1,7 +1,7 @@
 ---
 layout: species
 title: エゾメバル
-no: 13
+num: 13
 name: エゾメバル
 scientific: Sebastes taczanowskii
 classification: スズキ目 メバル科 メバル属

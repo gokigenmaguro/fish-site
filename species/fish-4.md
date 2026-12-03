@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ショウサイフグ
-no: 4
+num: 4
 name: ショウサイフグ
 scientific: Takifugu snyderi
 classification: フグ目 フグ科 トラフグ属

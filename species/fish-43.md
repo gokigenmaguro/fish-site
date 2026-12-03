@@ -1,7 +1,7 @@
 ---
 layout: species
 title: テリエビス
-no: 43
+num: 43
 name: テリエビス
 scientific: Sargocentron ittodai
 classification: キンメダイ目 イットウダイ科 イットウダイ属

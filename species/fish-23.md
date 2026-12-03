@@ -1,7 +1,7 @@
 ---
 layout: species
 title: コノシロ
-no: 23
+num: 23
 name: コノシロ
 scientific: Konosirus punctatus
 classification: ニシン目 ニシン科 コノシロ属

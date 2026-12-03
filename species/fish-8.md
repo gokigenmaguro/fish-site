@@ -1,7 +1,7 @@
 ---
 layout: species
 title: オキエソ
-no: 8
+num: 8
 name: オキエソ
 scientific: Trachinocephalus myops
 classification: ヒメ目 エソ科 オキエソ属

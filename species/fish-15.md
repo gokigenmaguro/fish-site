@@ -1,7 +1,7 @@
 ---
 layout: species
 title: アイナメ
-no: 15
+num: 15
 name: アイナメ
 scientific: Hexagrammos otakii
 classification: スズキ目 アイナメ科 アイナメ属

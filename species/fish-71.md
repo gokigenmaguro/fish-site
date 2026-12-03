@@ -1,7 +1,7 @@
 ---
 layout: species
 title: アオリイカ
-no: 71
+num: 71
 name: アオリイカ
 scientific: Sepioteuthis sp.
 classification: ツツイカ目 ヤリイカ科 アオリイカ属

@@ -1,7 +1,7 @@
 ---
 layout: species
 title: カンパチ
-no: 22
+num: 22
 name: カンパチ
 scientific: Seriola dumerili
 classification: スズキ目 アジ科 ブリ属

@@ -1,7 +1,7 @@
 ---
 layout: species
 title: アイカジカ
-no: 68
+num: 68
 name: アイカジカ
 scientific: Gymnocanthus intermedius
 classification: スズキ目 カジカ科 ツマグロカジカ属

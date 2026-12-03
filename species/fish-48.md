@@ -1,7 +1,7 @@
 ---
 layout: species
 title: チゴダラ
-no: 48
+num: 48
 name: チゴダラ
 scientific: Physiculus maximowiczi
 classification: タラ目 チゴダラ科 チゴダラ属

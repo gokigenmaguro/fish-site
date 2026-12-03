@@ -1,7 +1,7 @@
 ---
 layout: species
 title: トラフグ
-no: 5
+num: 5
 name: トラフグ
 scientific: Takifugu rubripes
 classification: フグ目 フグ科 トラフグ属

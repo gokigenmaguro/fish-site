@@ -1,7 +1,7 @@
 ---
 layout: species
 title: クロメバル
-no: 40
+num: 40
 name: クロメバル
 scientific: Sebastes ventricosus
 classification: スズキ目 メバル科 メバル属

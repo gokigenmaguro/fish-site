@@ -1,7 +1,7 @@
 ---
 layout: species
 title: アカカマス
-no: 64
+num: 64
 name: アカカマス
 scientific: Sphyraena pinguis
 classification: スズキ目 カマス科 カマス属

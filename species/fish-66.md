@@ -1,7 +1,7 @@
 ---
 layout: species
 title: イトヨリダイ
-no: 66
+num: 66
 name: イトヨリダイ
 scientific: Nemipterus japonicus
 classification: スズキ目 イトヨリダイ科 イトヨリダイ属

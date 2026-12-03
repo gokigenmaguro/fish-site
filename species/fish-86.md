@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ハモ
-no: 86
+num: 86
 name: ハモ
 scientific: Muraenesox cinereus
 classification: ウナギ目 ハモ科 ハモ属

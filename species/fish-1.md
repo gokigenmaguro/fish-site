@@ -1,7 +1,7 @@
 ---
 layout: species
 title: サワラ
-no: 1
+num: 1
 name: サワラ
 scientific: Scomberomorus niphonius
 classification: スズキ目 サバ科 サワラ属

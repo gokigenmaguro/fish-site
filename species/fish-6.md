@@ -1,7 +1,7 @@
 ---
 layout: species
 title: カサゴ
-no: 6
+num: 6
 name: カサゴ
 scientific: Sebastiscus marmoratus
 classification: スズキ目 メバル科 カサゴ属

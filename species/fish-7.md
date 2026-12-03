@@ -1,7 +1,7 @@
 ---
 layout: species
 title: カワハギ
-no: 7
+num: 7
 name: カワハギ
 scientific: Stephanolepis cirrhifer
 classification: フグ目 カワハギ科 カワハギ属

@@ -1,7 +1,7 @@
 ---
 layout: species
 title: キヌベラ
-no: 80
+num: 80
 name: キヌベラ
 scientific: Thalassoma cupido
 classification: スズキ目 ベラ科 ニシキベラ属

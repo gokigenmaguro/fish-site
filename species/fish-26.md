@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ゴンズイ
-no: 26
+num: 26
 name: ゴンズイ
 scientific: Plotosus lineatus
 classification: ナマズ目 ゴンズイ科 ゴンズイ属

@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ムシガレイ
-no: 62
+num: 62
 name: ムシガレイ
 scientific: Eopsetta grigorjewi
 classification: カレイ目 カレイ科 ムシガレイ属

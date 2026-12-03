@@ -1,7 +1,7 @@
 ---
 layout: species
 title: マエソ
-no: 20
+num: 20
 name: マエソ
 scientific: Saurida wanieso
 classification: ヒメ目 エソ科 マエソ属

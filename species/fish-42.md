@@ -1,7 +1,7 @@
 ---
 layout: species
 title: サヨリ
-no: 42
+num: 42
 name: サヨリ
 scientific: Hyporhamphus sajori
 classification: ダツ目 サヨリ科 サヨリ属

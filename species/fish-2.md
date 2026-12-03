@@ -1,7 +1,7 @@
 ---
 layout: species
 title: カタクチイワシ
-no: 2
+num: 2
 name: カタクチイワシ
 scientific: Engraulis japonicus
 classification: ニシン目 カタクチイワシ科 カタクチイワシ属

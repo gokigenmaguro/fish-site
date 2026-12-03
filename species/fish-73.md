@@ -1,7 +1,7 @@
 ---
 layout: species
 title: アカイカ
-no: 73
+num: 73
 name: アカイカ
 scientific: Ommastrephes bartramii
 classification: ツツイカ目 アカイカ科 アカイカ属

@@ -1,7 +1,7 @@
 ---
 layout: species
 title: シロシュモクザメ
-no: 87
+num: 87
 name: シロシュモクザメ
 scientific: Sphyrna zygaena
 classification: メジロザメ目 シュモクザメ科 シュモクザメ属

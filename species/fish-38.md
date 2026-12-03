@@ -1,7 +1,7 @@
 ---
 layout: species
 title: シロメバル
-no: 38
+num: 38
 name: シロメバル
 scientific: Sebastes cheni
 classification: スズキ目 メバル科 メバル属

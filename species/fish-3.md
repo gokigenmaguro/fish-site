@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ゴマサバ
-no: 3
+num: 3
 name: ゴマサバ
 scientific: Scomber australasicus
 classification: スズキ目 サバ科 サバ属

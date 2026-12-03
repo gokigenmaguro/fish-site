@@ -1,7 +1,7 @@
 ---
 layout: species
 title: マアジ
-no: 54
+num: 54
 name: マアジ
 scientific: Trachurus japonicus
 classification: スズキ目 アジ科 マアジ属

@@ -1,7 +1,7 @@
 ---
 layout: species
 title: シイラ
-no: 9
+num: 9
 name: シイラ
 scientific: Coryphaena hippurus
 classification: スズキ目 シイラ科 シイラ属

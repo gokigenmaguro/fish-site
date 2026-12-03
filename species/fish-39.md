@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ブリ
-no: 39
+num: 39
 name: ブリ
 scientific: Seriola quinqueradiata
 classification: スズキ目 アジ科 ブリ属

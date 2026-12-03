@@ -1,7 +1,7 @@
 ---
 layout: species
 title: マハゼ
-no: 56
+num: 56
 name: マハゼ
 scientific: Acanthogobius flavimanus
 classification: スズキ目 ハゼ科 マハゼ属

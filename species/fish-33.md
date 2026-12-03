@@ -1,7 +1,7 @@
 ---
 layout: species
 title: タマガシラ
-no: 33
+num: 33
 name: タマガシラ
 scientific: Scolopsis bimaculata
 classification: スズキ目 イトヨリダイ科 タマガシラ属

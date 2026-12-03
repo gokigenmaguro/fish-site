@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ヤマトカマス
-no: 41
+num: 41
 name: ヤマトカマス
 scientific: Sphyraena japonica
 classification: スズキ目 カマス科 カマス属

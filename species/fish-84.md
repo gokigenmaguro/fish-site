@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ワニエソ
-no: 84
+num: 84
 name: ワニエソ
 scientific: Saurida wanieso
 classification: ヒメ目 エソ科 マエソ属

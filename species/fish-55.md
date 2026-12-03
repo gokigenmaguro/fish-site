@@ -1,7 +1,7 @@
 ---
 layout: species
 title: アカメバル
-no: 55
+num: 55
 name: アカメバル
 scientific: Sebastes inermis
 classification: スズキ目 メバル科 メバル属

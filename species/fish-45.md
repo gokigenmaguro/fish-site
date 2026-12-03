@@ -1,7 +1,7 @@
 ---
 layout: species
 title: タチウオ
-no: 45
+num: 45
 name: タチウオ
 scientific: Trichiurus lepturus
 classification: スズキ目 タチウオ科 タチウオ属

@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ヒラメ
-no: 14
+num: 14
 name: ヒラメ
 scientific: Paralichthys olivaceus
 classification: カレイ目 ヒラメ科 ヒラメ属

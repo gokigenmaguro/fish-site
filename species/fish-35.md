@@ -1,7 +1,7 @@
 ---
 layout: species
 title: イシガキダイ
-no: 35
+num: 35
 name: イシガキダイ
 scientific: Oplegnathus punctatus
 classification: スズキ目 イシダイ科 イシダイ属

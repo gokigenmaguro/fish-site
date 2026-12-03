@@ -1,7 +1,7 @@
 ---
 layout: species
 title: クロタチカマス
-no: 70
+num: 70
 name: クロタチカマス
 scientific: Gempylus serpens
 classification: スズキ目 クロタチカマス科 クロタチカマス属

@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ケンサキイカ
-no: 85
+num: 85
 name: ケンサキイカ
 scientific: Uroteuthis edulis
 classification: ツツイカ目 ヤリイカ科 ケンサキイカ属

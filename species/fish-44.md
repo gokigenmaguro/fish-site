@@ -1,7 +1,7 @@
 ---
 layout: species
 title: コトヒキ
-no: 44
+num: 44
 name: コトヒキ
 scientific: Terapon jarbua
 classification: スズキ目 シマイサキ科 コトヒキ属

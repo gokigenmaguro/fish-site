@@ -1,7 +1,7 @@
 ---
 layout: species
 title: アオハタ
-no: 24
+num: 24
 name: アオハタ
 scientific: Epinephelus awoara
 classification: スズキ目 ハタ科 エピネフェルス属

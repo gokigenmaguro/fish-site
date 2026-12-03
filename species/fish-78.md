@@ -1,7 +1,7 @@
 ---
 layout: species
 title: カンモンハタ
-no: 78
+num: 78
 name: カンモンハタ
 scientific: Epinephelus merra
 classification: スズキ目 ハタ科 アカハタ属

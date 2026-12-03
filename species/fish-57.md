@@ -1,7 +1,7 @@
 ---
 layout: species
 title: イトフエフキ
-no: 57
+num: 57
 name: イトフエフキ
 scientific: Lethrinus genivittatus
 classification: スズキ目 フエフキダイ科 フエフキダイ属

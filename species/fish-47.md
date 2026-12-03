@@ -1,7 +1,7 @@
 ---
 layout: species
 title: シマアジ
-no: 47
+num: 47
 name: シマアジ
 scientific: Pseudocaranx dentex
 classification: スズキ目 アジ科 シマアジ属

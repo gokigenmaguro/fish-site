@@ -1,7 +1,7 @@
 ---
 layout: species
 title: メイチダイ
-no: 32
+num: 32
 name: メイチダイ
 scientific: Gymnocranius griseus
 classification: スズキ目 フエフキダイ科 メイチダイ属

@@ -1,7 +1,7 @@
 ---
 layout: species
 title: カマスサワラ
-no: 30
+num: 30
 name: カマスサワラ
 scientific: Acanthocybium solandri
 classification: スズキ目 サバ科 カマスサワラ属

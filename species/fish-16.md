@@ -1,7 +1,7 @@
 ---
 layout: species
 title: オウゴンムラソイ
-no: 16
+num: 16
 name: オウゴンムラソイ
 scientific: Sebastes pachycephalus
 classification: スズキ目 メバル科 メバル属

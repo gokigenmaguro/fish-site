@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ムラソイ
-no: 12
+num: 12
 name: ムラソイ
 scientific: Sebastes pachycephalus
 classification: スズキ目 メバル科 メバル属

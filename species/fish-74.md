@@ -1,7 +1,7 @@
 ---
 layout: species
 title: マルアジ
-no: 74
+num: 74
 name: マルアジ
 scientific: Decapterus maruadsi
 classification: スズキ目 アジ科 ムロアジ属

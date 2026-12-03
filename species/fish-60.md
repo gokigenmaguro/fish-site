@@ -1,7 +1,7 @@
 ---
 layout: species
 title: ムツ
-no: 60
+num: 60
 name: ムツ
 scientific: Scombrops boops
 classification: スズキ目 ムツ科 ムツ属

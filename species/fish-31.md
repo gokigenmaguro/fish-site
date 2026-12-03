@@ -1,7 +1,7 @@
 ---
 layout: species
 title: マルソウダ
-no: 31
+num: 31
 name: マルソウダ
 scientific: Auxis rochei
 classification: スズキ目 サバ科 ソウダガツオ属

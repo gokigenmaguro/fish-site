@@ -1,7 +1,7 @@
 ---
 layout: species
 title: マハタ
-no: 19
+num: 19
 name: マハタ
 scientific: Hyporthodus septemfasciatus
 classification: スズキ目 ハタ科 マハタ属

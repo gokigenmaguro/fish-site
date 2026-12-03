@@ -1,7 +1,7 @@
 ---
 layout: species
 title: クロソイ
-no: 11
+num: 11
 name: クロソイ
 scientific: Sebastes schlegelii
 classification: スズキ目 メバル科 メバル属

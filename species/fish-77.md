@@ -1,7 +1,7 @@
 ---
 layout: species
 title: バラハタ
-no: 77
+num: 77
 name: バラハタ
 scientific: Variola louti
 classification: スズキ目 ハタ科 バラハタ属

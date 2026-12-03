@@ -1,7 +1,7 @@
 ---
 layout: species
 title: キュウセン
-no: 83
+num: 83
 name: キュウセン
 scientific: Halichoeres poecilopterus
 classification: スズキ目 ベラ科 キュウセン属
