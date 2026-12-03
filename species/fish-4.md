@@ -1,0 +1,27 @@
+---
+layout: species
+title: ショウサイフグ
+no: 4
+name: ショウサイフグ
+scientific: Takifugu snyderi
+classification: フグ目 フグ科 トラフグ属
+order: フグ目
+family: フグ科
+genus: トラフグ属
+image: /assets/species/fish-4/01.jpg
+date: 2018-10-11
+instagram: https://www.instagram.com/p/Boy4ogpB-gy/
+photos:
+  - src: /assets/species/fish-4/01.jpg
+  - src: /assets/species/fish-4/02.jpg
+  - src: /assets/species/fish-4/03.jpg
+records:
+  - date: 2018-10-11
+    url: https://www.instagram.com/p/Boy4ogpB-gy/
+---
+
+分布:東北以南の各地沿岸域や沖合に面した砂底に生息する
+
+食性:甲殻類、多毛類、軟体動物を捕食
+
+網目模様が特徴的。尻びれが白い。

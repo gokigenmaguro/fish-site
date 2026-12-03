@@ -1,7 +1,7 @@
 ---
 layout: species
 title: キチヌ
-no: 87
+no: 88
 name: キチヌ
 scientific: Acanthopagrus latus
 order: スズキ目

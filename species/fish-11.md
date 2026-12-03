@@ -1,0 +1,26 @@
+---
+layout: species
+title: クロソイ
+no: 11
+name: クロソイ
+scientific: Sebastes schlegelii
+classification: スズキ目 メバル科 メバル属
+order: スズキ目
+family: メバル科
+genus: メバル属
+image: /assets/species/fish-11/01.jpg
+date: 2018-10-30
+instagram: https://www.instagram.com/p/BpjyCR-HBJD/
+photos:
+  - src: /assets/species/fish-11/01.jpg
+  - src: /assets/species/fish-11/02.jpg
+  - src: /assets/species/fish-11/03.jpg
+  - src: /assets/species/fish-11/04.jpg
+  - src: /assets/species/fish-11/05.jpg
+  - src: /assets/species/fish-11/06.jpg
+records:
+  - date: 2018-10-30
+    url: https://www.instagram.com/p/BpjyCR-HBJD/
+---
+
+分布:北海道から四国までの太平洋岸、日本海、瀬戸内海食性:小魚、甲殻類、多毛類などを捕食する
