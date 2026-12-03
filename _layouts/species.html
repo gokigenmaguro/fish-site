@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.name }} | {{ site.title }}</title>
+<title>{{ page.title }} | {{ site.title }}</title>
 <style>
   :root{
     --sea:#35c4e8; --sea-dark:#7fdcff; --aqua:#0a2236; --ink:#dbeef7; --muted:#7fa6ba;
@@ -80,12 +80,12 @@
   </div>
 </header>
 <main>
-  <p class="crumb"><a href="{{ '/species/' | relative_url }}">釣魚図鑑 索引</a> ＞ {{ page.name }}</p>
+  <p class="crumb"><a href="{{ '/species/' | relative_url }}">釣魚図鑑 索引</a> ＞ {{ page.title }}</p>
   <article class="spec">
     <span class="num">Fish No.{{ page.num }}</span>
-    <h2>{{ page.name }}</h2>
+    <h2>{{ page.title }}</h2>
     <p class="sci">{{ page.scientific }}</p>
-    {% if page.image %}<img class="photo" src="{{ page.image | relative_url }}" alt="{{ page.name }}">{% endif %}
+    {% if page.image %}<img class="photo" src="{{ page.image | relative_url }}" alt="{{ page.title }}">{% endif %}
     <table class="spec-table">
       <tr><th>分類</th><td>{% if page.classification %}{{ page.classification }}{% else %}{{ page.order }} {{ page.family }} {{ page.genus }}{% endif %}</td></tr>
       <tr><th>釣った日（投稿日）</th><td>{{ page.date }}</td></tr>
@@ -96,7 +96,7 @@
     <h3>写真</h3>
     <div class="gallery">
       {% for ph in page.photos %}
-      <figure><img src="{{ ph.src | relative_url }}" alt="{{ page.name }}">{% if ph.caption %}<figcaption>{{ ph.caption }}</figcaption>{% endif %}</figure>
+      <figure><img src="{{ ph.src | relative_url }}" alt="{{ page.title }}">{% if ph.caption %}<figcaption>{{ ph.caption }}</figcaption>{% endif %}</figure>
       {% endfor %}
     </div>
     {% endif %}

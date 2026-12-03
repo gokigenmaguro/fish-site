@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>第{{ page.num }}話 {{ page.name }} | {{ site.title }}</title>
+<title>{{ page.title }} | {{ site.title }}</title>
 <style>
   :root{
     --sea:#35c4e8; --sea-dark:#7fdcff; --aqua:#0a2236; --ink:#dbeef7; --muted:#7fa6ba;
@@ -78,12 +78,12 @@
   </div>
 </header>
 <main>
-  <p class="crumb"><a href="{{ '/analyzer/' | relative_url }}">フィッシュアナライザー 全話一覧</a> ＞ 第{{ page.num }}話 {{ page.name }}</p>
+  <p class="crumb"><a href="{{ '/analyzer/' | relative_url }}">フィッシュアナライザー 全話一覧</a> ＞ {{ page.title }}</p>
   <article class="spec">
     <span class="num">第{{ page.num }}話</span>{% if page.note %} <span class="num special">{{ page.note }}</span>{% endif %}
-    <h2>{{ page.name }}</h2>
+    <h2>{{ page.title }}</h2>
     <p class="sci">{{ page.scientific }}</p>
-    {% if page.image %}<img class="photo" src="{{ page.image | relative_url }}" alt="{{ page.name }}">{% endif %}
+    {% if page.image %}<img class="photo" src="{{ page.image | relative_url }}" alt="{{ page.title }}">{% endif %}
     <table class="spec-table">
       <tr><th>分類</th><td>{{ page.family }}</td></tr>
       {% if page.size %}<tr><th>大きさ</th><td>{{ page.size }}</td></tr>{% endif %}
@@ -97,7 +97,7 @@
     {% if page.youtube %}
     <h3>動画</h3>
     <div class="video">
-      <iframe src="https://www.youtube-nocookie.com/embed/{{ page.youtube | split: '/' | last }}" title="FISH ANALYZER 第{{ page.num }}話 {{ page.name }}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      <iframe src="https://www.youtube-nocookie.com/embed/{{ page.youtube | split: '/' | last }}" title="FISH ANALYZER {{ page.title }}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
     </div>
     <a class="btn" href="{{ page.youtube }}">YouTubeで見る</a>
     {% else %}
