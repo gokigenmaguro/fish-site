@@ -20,6 +20,13 @@ hero: true
 </div>
 </div>
 
+<div class="ad-slot">
+  <span class="ad-label">広告</span>
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BIJG5+FA4LAA+4NJ4+609HT" rel="nofollow">
+  <img border="0" width="300" height="250" alt="" src="https://www23.a8.net/svt/bgt?aid=261205493924&wid=003&eno=01&mid=s00000021712001009000&mc=1"></a>
+  <img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BIJG5+FA4LAA+4NJ4+609HT" alt="">
+</div>
+
 ## 釣魚図鑑（新着）
 
 <div class="grid">
@@ -56,7 +63,9 @@ hero: true
   {% if forloop.index == 6 %}
   <article class="card ad-card">
     <span class="ad-label">広告</span>
-    <p class="ad-ph">ここに広告が入ります</p>
+    <a href="https://px.a8.net/svt/ejp?a8mat=4BIJG5+BAN4HU+Y92+7XZS5D" rel="nofollow">
+    <img border="0" width="300" height="250" alt="" src="https://www28.a8.net/svt/bgt?aid=261205493683&wid=003&eno=01&mid=s00000004439048036000&mc=1"></a>
+    <img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BIJG5+BAN4HU+Y92+7XZS5D" alt="">
   </article>
   {% endif %}
 {% endfor %}
