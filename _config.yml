@@ -6,6 +6,6 @@ url: ""
 species_count: 88
 episodes_count: 18
 
-google_analytics: ""  # GA4測定ID（G-XXXXXXXXXX）を入れると全ページに計測タグが入る
+google_analytics: "G-XRSTPGEP3F"  # GA4測定ID（G-XXXXXXXXXX）を入れると全ページに計測タグが入る
 
 hero_youtube: "e1awsdm6Ezw"  # トップのヒーロー動画（YouTube限定公開）の動画ID
