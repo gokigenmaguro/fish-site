@@ -108,7 +108,7 @@
     {% if page.pixta %}<a class="btn" href="{{ page.pixta }}">PIXTAで元映像を見る</a>{% endif %}
     {% if page.species_url %}<a class="btn analyzer" href="{{ page.species_url | relative_url }}">釣魚図鑑「{{ page.species_name }}」のページへ</a>{% endif %}
   </article>
-  {% include ad.html %}
+  {% include ad-episode.html %}
   <div class="pager">
     {% if page.prev_no %}<a href="{{ '/analyzer/ep' | append: page.prev_no | append: '/' | relative_url }}">← 前の話　第{{ page.prev_no }}話 {{ page.prev_name }}</a>{% else %}<span class="spacer"></span>{% endif %}
     <a href="{{ '/analyzer/' | relative_url }}">全話一覧へ</a>
