@@ -20,12 +20,6 @@ hero: true
 </div>
 </div>
 
-<div class="with-side">
-<aside class="side">
-{% include taxonomy-tree.html %}
-</aside>
-<div class="side-main">
-
 ## 釣魚図鑑（新着）
 
 <div class="grid">
@@ -69,6 +63,3 @@ hero: true
 </div>
 
 <p>FISH ANALYZERの全話一覧は<a href="{{ '/analyzer/' | relative_url }}">フィッシュアナライザーページ</a>から（第1話から・あいうえお順索引付き）。</p>
-
-</div>
-</div>

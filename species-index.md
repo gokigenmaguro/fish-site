@@ -2,6 +2,7 @@
 layout: default
 title: 釣魚図鑑 索引
 permalink: /species/
+wide: true
 ---
 
 <div class="lead">
