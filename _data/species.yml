@@ -166,7 +166,7 @@
   url: /species/fish-15.html
 - num: 16
   name: オウゴンムラソイ
-  scientific: Sebastes pachycephalus
+  scientific: Sebastes nudus
   classification: スズキ目 メバル科 メバル属
   family: メバル科
   slug: fish-16
@@ -188,8 +188,8 @@
   url: /species/fish-17.html
 - num: 18
   name: ナンヨウカイワリ
-  scientific: Carangoides orthogrammus
-  classification: スズキ目 アジ科 ヨロイアジ属
+  scientific: Ferdauia orthogrammus
+  classification: スズキ目 アジ科 ナンヨウカイワリ属
   family: アジ科
   slug: fish-18
   date: 2018-11-24
@@ -210,7 +210,7 @@
   url: /species/fish-19.html
 - num: 20
   name: マエソ
-  scientific: Saurida wanieso
+  scientific: Saurida macrolepis
   classification: ヒメ目 エソ科 マエソ属
   family: エソ科
   slug: fish-20
@@ -244,8 +244,8 @@
 - num: 23
   name: コノシロ
   scientific: Konosirus punctatus
-  classification: ニシン目 ニシン科 コノシロ属
-  family: ニシン科
+  classification: ニシン目 コノシロ科 コノシロ属
+  family: コノシロ科
   slug: fish-23
   date: 2018-12-28
   post_date: 2018-12-28
@@ -255,7 +255,7 @@
 - num: 24
   name: アオハタ
   scientific: Epinephelus awoara
-  classification: スズキ目 ハタ科 エピネフェルス属
+  classification: スズキ目 ハタ科 アカハタ属
   family: ハタ科
   slug: fish-24
   date: 2019-02-04
@@ -299,8 +299,8 @@
 - num: 28
   name: マダイ
   scientific: Pagrus major
-  classification: スズキ目 マダイ科 マダイ属
-  family: マダイ科
+  classification: スズキ目 タイ科 マダイ属
+  family: タイ科
   slug: fish-28
   date: 2019-08-21
   post_date: 2019-08-21
@@ -310,7 +310,7 @@
 - num: 29
   name: アカハタ
   scientific: Epinephelus fasciatus
-  classification: ススキ目 ハタ科 エピネフェルス属
+  classification: スズキ目 ハタ科 アカハタ属
   family: ハタ科
   slug: fish-29
   date: 2019-08-28
@@ -387,7 +387,7 @@
 - num: 36
   name: マハタモドキ
   scientific: Hyporthodus octofasciatus
-  classification: スズキ目 ハタ科 ヒポルソドゥス属
+  classification: スズキ目 ハタ科 マハタ属
   family: ハタ科
   slug: fish-36
   date: 2020-01-16
@@ -540,7 +540,7 @@
   url: /species/fish-49.html
 - num: 50
   name: ホウセキキントキ
-  scientific: Cookeolus japonicus
+  scientific: Priacanthus hamrur
   classification: スズキ目 キントキダイ科 キントキダイ属
   family: キントキダイ科
   slug: fish-50
@@ -562,8 +562,8 @@
   url: /species/fish-51.html
 - num: 52
   name: マゴチ
-  scientific: Platycephalus sp.
-  classification: カサゴ目 コチ科 コチ属
+  scientific: Platycephalus sp. 2
+  classification: スズキ目 コチ科 コチ属
   family: コチ科
   slug: fish-52
   date: 2020-08-26
@@ -640,7 +640,7 @@
 - num: 59
   name: オオモンハタ
   scientific: Epinephelus areolatus
-  classification: スズキ目 ハタ科 エピネフェルス属
+  classification: スズキ目 ハタ科 アカハタ属
   family: ハタ科
   slug: fish-59
   date: 2020-11-18
@@ -728,7 +728,7 @@
 - num: 67
   name: ホウセキハタ
   scientific: Epinephelus chlorostigma
-  classification: スズキ目 ハタ科 エピネフェルス属
+  classification: スズキ目 ハタ科 アカハタ属
   family: ハタ科
   slug: fish-67
   date: 2022-06-29

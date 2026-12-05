@@ -3,11 +3,11 @@ layout: species
 title: ナンヨウカイワリ
 num: 18
 name: ナンヨウカイワリ
-scientific: Carangoides orthogrammus
-classification: スズキ目 アジ科 ヨロイアジ属
+scientific: Ferdauia orthogrammus
+classification: スズキ目 アジ科 ナンヨウカイワリ属
 order: スズキ目
 family: アジ科
-genus: ヨロイアジ属
+genus: ナンヨウカイワリ属
 image: /assets/species/fish-18/01.jpg
 date: 2018-11-24
 instagram: https://www.instagram.com/p/Bqj7P0Enack/

@@ -4,10 +4,10 @@ title: アカハタ
 num: 29
 name: アカハタ
 scientific: Epinephelus fasciatus
-classification: ススキ目 ハタ科 エピネフェルス属
-order: ススキ目
+classification: スズキ目 ハタ科 アカハタ属
+order: スズキ目
 family: ハタ科
-genus: エピネフェルス属
+genus: アカハタ属
 image: /assets/species/fish-29/01.jpg
 date: 2019-08-28
 instagram: https://www.instagram.com/p/B1ujnF_p0uZ/

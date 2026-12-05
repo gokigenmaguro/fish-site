@@ -4,10 +4,10 @@ title: アオハタ
 num: 24
 name: アオハタ
 scientific: Epinephelus awoara
-classification: スズキ目 ハタ科 エピネフェルス属
+classification: スズキ目 ハタ科 アカハタ属
 order: スズキ目
 family: ハタ科
-genus: エピネフェルス属
+genus: アカハタ属
 image: /assets/species/fish-24/01.jpg
 date: 2019-02-04
 instagram: https://www.instagram.com/p/Btdd4BInZ6k/

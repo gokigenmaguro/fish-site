@@ -3,7 +3,7 @@ layout: species
 title: マエソ
 num: 20
 name: マエソ
-scientific: Saurida wanieso
+scientific: Saurida macrolepis
 classification: ヒメ目 エソ科 マエソ属
 order: ヒメ目
 family: エソ科

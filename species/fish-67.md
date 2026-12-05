@@ -4,10 +4,10 @@ title: ホウセキハタ
 num: 67
 name: ホウセキハタ
 scientific: Epinephelus chlorostigma
-classification: スズキ目 ハタ科 エピネフェルス属
+classification: スズキ目 ハタ科 アカハタ属
 order: スズキ目
 family: ハタ科
-genus: エピネフェルス属
+genus: アカハタ属
 image: /assets/species/fish-67/01.jpg
 date: 2022-06-29
 instagram: https://www.instagram.com/p/CfaU4moPBef/

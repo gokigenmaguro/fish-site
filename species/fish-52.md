@@ -3,9 +3,9 @@ layout: species
 title: マゴチ
 num: 52
 name: マゴチ
-scientific: Platycephalus sp.
-classification: カサゴ目 コチ科 コチ属
-order: カサゴ目
+scientific: Platycephalus sp. 2
+classification: スズキ目 コチ科 コチ属
+order: スズキ目
 family: コチ科
 genus: コチ属
 image: /assets/species/fish-52/01.jpg

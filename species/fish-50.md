@@ -3,7 +3,7 @@ layout: species
 title: ホウセキキントキ
 num: 50
 name: ホウセキキントキ
-scientific: Cookeolus japonicus
+scientific: Priacanthus hamrur
 classification: スズキ目 キントキダイ科 キントキダイ属
 order: スズキ目
 family: キントキダイ科

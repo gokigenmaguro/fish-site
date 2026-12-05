@@ -4,9 +4,9 @@ title: マダイ
 num: 28
 name: マダイ
 scientific: Pagrus major
-classification: スズキ目 マダイ科 マダイ属
+classification: スズキ目 タイ科 マダイ属
 order: スズキ目
-family: マダイ科
+family: タイ科
 genus: マダイ属
 image: /assets/species/fish-28/01.jpg
 date: 2019-08-21

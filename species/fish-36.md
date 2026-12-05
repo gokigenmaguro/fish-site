@@ -4,10 +4,10 @@ title: マハタモドキ
 num: 36
 name: マハタモドキ
 scientific: Hyporthodus octofasciatus
-classification: スズキ目 ハタ科 ヒポルソドゥス属
+classification: スズキ目 ハタ科 マハタ属
 order: スズキ目
 family: ハタ科
-genus: ヒポルソドゥス属
+genus: マハタ属
 image: /assets/species/fish-36/01.jpg
 date: 2020-01-16
 instagram: https://www.instagram.com/p/B7YmsPLJ4Sl/
