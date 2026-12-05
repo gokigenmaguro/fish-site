@@ -6,12 +6,12 @@
 <title>{{ page.title }} | {{ site.title }}</title>
 <style>
   :root{
-    --sea:#35c4e8; --sea-dark:#7fdcff; --aqua:#0a2236; --ink:#dbeef7; --muted:#7fa6ba;
-    --card:#0a2236; --line:#1d4e6b; --accent:#ffb703; --bg:#04121f;
+    --sea:#6db9ff; --sea-dark:#9fd0ff; --aqua:#123a85; --ink:#e8f1ff; --muted:#a9c3ee;
+    --card:#123a85; --line:#3363b8; --accent:#ffb703; --bg:#0a2a6e;
   }
   *{box-sizing:border-box}
   body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg)}
-  header{background:linear-gradient(135deg,#062a44,#0b5fa5);color:#fff;padding:28px 20px 22px}
+  header{background:linear-gradient(135deg,#0d3691,#1a63c8);color:#fff;padding:28px 20px 22px}
   header .wrap, main, footer .wrap{max-width:960px;margin:0 auto}
   header h1{margin:0;font-size:30px;letter-spacing:.08em;font-weight:800}
   header p{margin:6px 0 0;opacity:.92;font-size:13px;letter-spacing:.14em}
@@ -20,7 +20,7 @@
   main{padding:22px 20px 10px}
   .lead{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:15px;line-height:1.8}
   .lead a{color:var(--sea);font-weight:700}
-  h2{font-size:19px;margin:30px 0 12px;color:#eaf7ff;letter-spacing:.06em;border-left:4px solid var(--sea);padding-left:10px}
+  h2{font-size:19px;margin:30px 0 12px;color:#eef6ff;letter-spacing:.06em;border-left:4px solid var(--sea);padding-left:10px}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
   .card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
   .card::before,.card::after{content:"";position:absolute;width:16px;height:16px;border:2px solid var(--sea);opacity:.85}
@@ -31,7 +31,7 @@
   .card .special{background:var(--accent);color:#231a00;border-color:var(--accent)}
   .card h3{margin:10px 0 2px;font-size:17px;color:#fff}
   .card .sci{font-style:italic;color:var(--muted);font-size:13px;margin:0}
-  .card .fam{display:inline-block;margin-top:8px;font-size:12px;color:var(--sea-dark);background:rgba(53,196,232,.12);border-radius:4px;padding:2px 8px}
+  .card .fam{display:inline-block;margin-top:8px;font-size:12px;color:var(--sea-dark);background:rgba(109,185,255,.12);border-radius:4px;padding:2px 8px}
   .card .date{margin:10px 0 0;font-size:12px;color:var(--muted)}
   .card .links{margin-top:8px;font-size:13px}
   .card .links a{color:var(--sea);font-weight:700;text-decoration:none}
@@ -41,10 +41,10 @@
   .ad-label{display:block;font-size:11px;color:var(--muted);letter-spacing:.25em;margin-bottom:6px}
   .ad-ph{margin:0;color:var(--muted);font-size:14px}
   .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-  .stats span{border:1px solid var(--sea);color:#eaf7ff;font-size:13px;font-weight:700;border-radius:999px;padding:4px 14px;letter-spacing:.05em}
+  .stats span{border:1px solid var(--sea);color:#eef6ff;font-size:13px;font-weight:700;border-radius:999px;padding:4px 14px;letter-spacing:.05em}
   .stats span b{color:var(--accent);font-size:16px}
   .gateways{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px}
-  .gate{display:block;background:rgba(53,196,232,.06);border:1px solid var(--sea);border-radius:10px;padding:18px;text-decoration:none;color:var(--ink)}
+  .gate{display:block;background:rgba(109,185,255,.06);border:1px solid var(--sea);border-radius:10px;padding:18px;text-decoration:none;color:var(--ink)}
   .gate .g-title{font-size:19px;font-weight:700;color:#fff;margin:0 0 6px;letter-spacing:.05em}
   .gate .g-sub{font-size:13px;color:var(--muted);margin:0;line-height:1.7}
   .gate .g-count{font-size:24px;font-weight:700;color:var(--sea)}
@@ -52,15 +52,15 @@
   .card.ad-card{border-style:dashed;background:rgba(255,255,255,.03);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:200px}
   .card.ad-card::before,.card.ad-card::after{display:none}
   header.hero-video-bg{height:clamp(340px,60vh,560px);container-type:size;display:flex;align-items:flex-end}
-  header.hero-video-bg::after{z-index:2;background:linear-gradient(180deg,rgba(3,17,30,.28) 0%,rgba(3,17,30,.05) 45%,rgba(3,17,30,.50) 100%)}
+  header.hero-video-bg::after{z-index:2;background:linear-gradient(180deg,rgba(5,20,56,.28) 0%,rgba(5,20,56,.05) 45%,rgba(5,20,56,.50) 100%)}
   header.hero-video-bg .fish{display:none}
   .hero-bg{position:absolute;inset:0;overflow:hidden;z-index:1;background:#000}
   .hero-bg iframe{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100%;height:100%;width:max(100cqw,177.78cqh);height:max(56.25cqw,100cqh);border:0;pointer-events:none}
   /* --- Hero / animation --- */
   header{position:relative;overflow:hidden;padding:40px 20px 56px}
   header::before{content:"";position:absolute;inset:0;background-image:var(--hero);background-size:cover;background-position:center 40%}
-  header::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(3,17,30,.92) 25%,rgba(4,26,44,.55) 65%,rgba(4,26,44,.3))}
-  .scanline{position:absolute;left:0;right:0;height:64px;z-index:1;background:linear-gradient(180deg,transparent,rgba(53,196,232,.14),transparent);animation:scan 7s ease-in-out infinite}
+  header::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(5,20,56,.92) 25%,rgba(8,32,84,.55) 65%,rgba(8,32,84,.3))}
+  .scanline{position:absolute;left:0;right:0;height:64px;z-index:1;background:linear-gradient(180deg,transparent,rgba(109,185,255,.14),transparent);animation:scan 7s ease-in-out infinite}
   @keyframes scan{0%,100%{top:-10%}50%{top:96%}}
   header .wrap{position:relative;z-index:3}
   header h1{text-shadow:0 2px 14px rgba(0,0,0,.6)}
@@ -73,17 +73,48 @@
   .waves.w2{opacity:.4;animation-duration:15s;animation-direction:reverse}
   @keyframes wave{to{transform:translateX(-50%)}}
   .card{transition:transform .25s ease,box-shadow .25s ease}
-  .card:hover{transform:translateY(-5px);box-shadow:0 12px 28px rgba(53,196,232,.22)}
+  .card:hover{transform:translateY(-5px);box-shadow:0 12px 28px rgba(109,185,255,.22)}
   .gate{transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
-  .gate:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(53,196,232,.25);background:rgba(53,196,232,.12)}
+  .gate:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(109,185,255,.25);background:rgba(109,185,255,.12)}
   .tree details{border:1px solid var(--line);border-radius:10px;background:var(--card);margin:10px 0;padding:6px 16px}
-  .tree summary{cursor:pointer;font-size:16px;font-weight:700;color:#eaf7ff;padding:8px 0;letter-spacing:.04em}
+  .tree summary{cursor:pointer;font-size:16px;font-weight:700;color:#eef6ff;padding:8px 0;letter-spacing:.04em}
   .tree .genus{margin:6px 0 12px 14px}
   .tree .gname{font-style:italic;color:var(--sea-dark);font-size:14px;font-weight:700}
   .tree ul{list-style:none;margin:6px 0 10px;padding:0 0 0 12px;border-left:2px solid var(--line)}
   .tree li{margin:5px 0;font-size:14px}
   .tree li a{color:var(--sea);text-decoration:none;font-weight:700}
   .g-icon{display:inline-block;width:20px;height:20px;vertical-align:-3px;margin-right:7px}
+  /* --- Side layout + taxonomy mind-map tree --- */
+  .with-side{display:flex;gap:22px;align-items:flex-start;margin-top:22px}
+  .side{width:304px;flex:0 0 304px;position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 10px 16px}
+  .side-main{flex:1;min-width:0}
+  .side-main h2:first-child{margin-top:0}
+  .mtree-head{margin:0 0 4px;text-align:left}
+  .mtree .nd{display:inline-block;padding:3px 10px;border:1px solid var(--sea);border-radius:999px;background:#0d3276;color:#d6e9ff;font-size:12.5px;line-height:1.5}
+  .mtree .nd.rt{background:#1450a0;font-size:15px;font-weight:800;border-color:var(--sea-dark)}
+  .mtree .nd.cl{background:#103a80;font-weight:700}
+  .mtree .nd.od{background:#0d3276}
+  .mtree .nd.fm{background:#0a2a5e;border-color:#3363b8}
+  .mtree .nd.gn{background:transparent;border-style:dashed;color:var(--sea-dark)}
+  .mtree .cnt{color:var(--muted);font-size:10.5px;margin-left:5px}
+  .mtree ul{list-style:none;margin:0;padding-left:17px;position:relative}
+  .mtree ul.mt{padding-left:2px}
+  .mtree ul:before{content:"";position:absolute;left:6px;top:0;bottom:10px;border-left:2px solid var(--line)}
+  .mtree ul.mt:before{display:none}
+  .mtree li{position:relative;padding:3.5px 0}
+  .mtree ul li:before{content:"";position:absolute;left:-11px;top:16px;width:11px;border-top:2px solid var(--line)}
+  .mtree ul.mt>li:before{display:none}
+  .mtree summary{cursor:pointer;list-style:none;outline:none;display:inline}
+  .mtree summary::-webkit-details-marker{display:none}
+  .mtree summary:hover .nd{border-color:var(--sea-dark)}
+  .mtree li.sp{padding:2px 0}
+  .mtree li.sp:before{top:12px}
+  .mtree li.sp a{color:var(--ink);text-decoration:none;font-size:12.5px;border-bottom:1px dotted var(--sea)}
+  .mtree li.sp a:hover{color:var(--sea-dark)}
+  @media (max-width:900px){
+    .with-side{flex-direction:column}
+    .side{width:auto;flex:none;position:static;max-height:none;align-self:stretch}
+  }
   .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
   .reveal.in{opacity:1;transform:none}
   @media (prefers-reduced-motion: reduce){
@@ -112,8 +143,8 @@
   <span class="bubble" style="left:74%;width:6px;height:6px;animation-duration:6s;animation-delay:2s"></span>
   <span class="bubble" style="left:88%;width:14px;height:14px;animation-duration:10s;animation-delay:.3s"></span>
   <svg class="fish" viewBox="0 0 100 40" aria-hidden="true"><path d="M4 20 Q30 2 58 14 L88 4 Q80 20 88 36 L58 26 Q30 38 4 20 Z M70 16 a3.4 3.4 0 1 0 .1 0" fill="#fff"/></svg>
-  <svg class="waves" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 15 Q75 2 150 15 T300 15 T450 15 T600 15 T750 15 T900 15 T1050 15 T1200 15 T1350 15 T1500 15 T1650 15 T1800 15 T1950 15 T2100 15 T2250 15 T2400 15 L2400 30 L0 30 Z" fill="#04121f"/></svg>
-  <svg class="waves w2" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 Q75 6 150 18 T300 18 T450 18 T600 18 T750 18 T900 18 T1050 18 T1200 18 T1350 18 T1500 18 T1650 18 T1800 18 T1950 18 T2100 18 T2250 18 T2400 18 L2400 30 L0 30 Z" fill="#04121f"/></svg>
+  <svg class="waves" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 15 Q75 2 150 15 T300 15 T450 15 T600 15 T750 15 T900 15 T1050 15 T1200 15 T1350 15 T1500 15 T1650 15 T1800 15 T1950 15 T2100 15 T2250 15 T2400 15 L2400 30 L0 30 Z" fill="#0a2a6e"/></svg>
+  <svg class="waves w2" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 Q75 6 150 18 T300 18 T450 18 T600 18 T750 18 T900 18 T1050 18 T1200 18 T1350 18 T1500 18 T1650 18 T1800 18 T1950 18 T2100 18 T2250 18 T2400 18 L2400 30 L0 30 Z" fill="#0a2a6e"/></svg>
   <div class="wrap">
     <h1>{{ site.title }}</h1>
     <p>FISH ANALYZER｜魚を解析するショート図鑑</p>

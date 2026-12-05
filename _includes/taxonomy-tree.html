@@ -1,0 +1,84 @@
+<div class="mtree">
+  <p class="mtree-head"><span class="nd rt">魚類</span></p>
+  {% assign orders = site.data.species | group_by_exp: "sp", "sp.classification | split: ' ' | first" | sort: "name" %}
+  <ul class="mt">
+    <li class="cls"><details open><summary><span class="nd cl">軟骨魚綱</span></summary>
+      <ul>
+      {% for o in orders %}{% if o.name == "メジロザメ目" %}
+        <li class="ord"><details><summary><span class="nd od">{{ o.name }}</span><span class="cnt">{{ o.items | size }}種</span></summary>
+          <ul>
+          {% assign fams = o.items | group_by: "family" | sort: "name" %}
+          {% for f in fams %}
+            <li class="fam"><details><summary><span class="nd fm">{{ f.name }}</span><span class="cnt">{{ f.items | size }}種</span></summary>
+              <ul>
+              {% assign genera = f.items | group_by_exp: "sp", "sp.classification | split: ' ' | last" | sort: "name" %}
+              {% for g in genera %}
+                <li class="gen"><span class="nd gn">{{ g.name }}</span>
+                  <ul>
+                  {% assign items = g.items | sort: "num" %}
+                  {% for sp in items %}<li class="sp"><a href="{{ sp.url | relative_url }}">No.{{ sp.num }} {{ sp.name }}</a></li>{% endfor %}
+                  </ul>
+                </li>
+              {% endfor %}
+              </ul>
+            </details></li>
+          {% endfor %}
+          </ul>
+        </details></li>
+      {% endif %}{% endfor %}
+      </ul>
+    </details></li>
+    <li class="cls"><details open><summary><span class="nd cl">硬骨魚綱</span></summary>
+      <ul>
+      {% for o in orders %}{% unless o.name == "メジロザメ目" or o.name == "ツツイカ目" %}
+        <li class="ord"><details{% if o.name == "スズキ目" %} open{% endif %}><summary><span class="nd od">{{ o.name }}</span><span class="cnt">{{ o.items | size }}種</span></summary>
+          <ul>
+          {% assign fams = o.items | group_by: "family" | sort: "name" %}
+          {% for f in fams %}
+            <li class="fam"><details><summary><span class="nd fm">{{ f.name }}</span><span class="cnt">{{ f.items | size }}種</span></summary>
+              <ul>
+              {% assign genera = f.items | group_by_exp: "sp", "sp.classification | split: ' ' | last" | sort: "name" %}
+              {% for g in genera %}
+                <li class="gen"><span class="nd gn">{{ g.name }}</span>
+                  <ul>
+                  {% assign items = g.items | sort: "num" %}
+                  {% for sp in items %}<li class="sp"><a href="{{ sp.url | relative_url }}">No.{{ sp.num }} {{ sp.name }}</a></li>{% endfor %}
+                  </ul>
+                </li>
+              {% endfor %}
+              </ul>
+            </details></li>
+          {% endfor %}
+          </ul>
+        </details></li>
+      {% endunless %}{% endfor %}
+      </ul>
+    </details></li>
+    <li class="cls"><details><summary><span class="nd cl">イカ類（頭足綱）</span></summary>
+      <ul>
+      {% for o in orders %}{% if o.name == "ツツイカ目" %}
+        <li class="ord"><details><summary><span class="nd od">{{ o.name }}</span><span class="cnt">{{ o.items | size }}種</span></summary>
+          <ul>
+          {% assign fams = o.items | group_by: "family" | sort: "name" %}
+          {% for f in fams %}
+            <li class="fam"><details><summary><span class="nd fm">{{ f.name }}</span><span class="cnt">{{ f.items | size }}種</span></summary>
+              <ul>
+              {% assign genera = f.items | group_by_exp: "sp", "sp.classification | split: ' ' | last" | sort: "name" %}
+              {% for g in genera %}
+                <li class="gen"><span class="nd gn">{{ g.name }}</span>
+                  <ul>
+                  {% assign items = g.items | sort: "num" %}
+                  {% for sp in items %}<li class="sp"><a href="{{ sp.url | relative_url }}">No.{{ sp.num }} {{ sp.name }}</a></li>{% endfor %}
+                  </ul>
+                </li>
+              {% endfor %}
+              </ul>
+            </details></li>
+          {% endfor %}
+          </ul>
+        </details></li>
+      {% endif %}{% endfor %}
+      </ul>
+    </details></li>
+  </ul>
+</div>
