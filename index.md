@@ -4,6 +4,8 @@ title: トップ
 hero: true
 ---
 
+<p style="text-align:right;margin:0 0 12px;font-size:13px"><span style="display:inline-block;border:1px solid #6db9ff;border-radius:999px;padding:4px 4px"><span style="color:#ffb703;font-weight:700;padding:0 10px">日本語</span><span style="color:#3363b8">|</span><a href="{{ '/en/' | relative_url }}" style="color:#6db9ff;text-decoration:none;padding:0 10px">English</a></span></p>
+
 <div class="lead">
 釣って、出会って、記録する魚図鑑です。自分で釣った魚だけを集めた「釣魚図鑑」と、各地の海の水中で出会った魚を解析する動画シリーズ「FISH ANALYZER」の2つのコレクションを公開しています。
 <div class="gateways">

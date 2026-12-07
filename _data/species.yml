@@ -882,9 +882,11 @@
   url: /species/fish-80.html
 - num: 81
   name: フエフキダイ
+  name_en: Chinese emperor
   scientific: Lethrinus haematopterus
   classification: スズキ目 フエフキダイ科 フエフキダイ属
   family: フエフキダイ科
+  family_en: Emperors
   slug: fish-81
   date: 2023-07-23
   post_date: 2023-07-23
@@ -893,9 +895,11 @@
   url: /species/fish-81.html
 - num: 82
   name: ホシササノハベラ
+  name_en: Bambooleaf wrasse
   scientific: Pseudolabrus sieboldi
   classification: スズキ目 ベラ科 ササノハベラ属
   family: ベラ科
+  family_en: Wrasses
   slug: fish-82
   date: 2023-08-15
   post_date: 2023-08-15
@@ -904,9 +908,11 @@
   url: /species/fish-82.html
 - num: 83
   name: キュウセン
+  name_en: Multicolorfin rainbowfish
   scientific: Halichoeres poecilopterus
   classification: スズキ目 ベラ科 キュウセン属
   family: ベラ科
+  family_en: Wrasses
   slug: fish-83
   date: 2023-08-16
   post_date: 2023-08-16
@@ -915,9 +921,11 @@
   url: /species/fish-83.html
 - num: 84
   name: ワニエソ
+  name_en: Wanieso lizardfish
   scientific: Saurida wanieso
   classification: ヒメ目 エソ科 マエソ属
   family: エソ科
+  family_en: Lizardfishes
   slug: fish-84
   date: 2023-08-18
   post_date: 2023-08-18
@@ -926,9 +934,11 @@
   url: /species/fish-84.html
 - num: 85
   name: ケンサキイカ
+  name_en: Swordtip squid
   scientific: Uroteuthis edulis
   classification: ツツイカ目 ヤリイカ科 ケンサキイカ属
   family: ヤリイカ科
+  family_en: Pencil squids
   slug: fish-85
   date: 2023-08-21
   post_date: 2023-08-21
@@ -937,9 +947,11 @@
   url: /species/fish-85.html
 - num: 86
   name: ハモ
+  name_en: Daggertooth pike conger
   scientific: Muraenesox cinereus
   classification: ウナギ目 ハモ科 ハモ属
   family: ハモ科
+  family_en: Pike congers
   slug: fish-86
   date: 2023-08-30
   post_date: 2023-08-30
@@ -948,9 +960,11 @@
   url: /species/fish-86.html
 - num: 87
   name: シロシュモクザメ
+  name_en: Smooth hammerhead
   scientific: Sphyrna zygaena
   classification: メジロザメ目 シュモクザメ科 シュモクザメ属
   family: シュモクザメ科
+  family_en: Hammerhead sharks
   slug: fish-87
   date: 2023-10-20
   post_date: 2023-10-20
@@ -959,9 +973,11 @@
   url: /species/fish-87.html
 - num: 88
   name: キチヌ
+  name_en: Yellowfin seabream
   scientific: Acanthopagrus latus
   classification: スズキ目 タイ科 クロダイ属
   family: タイ科
+  family_en: Porgies
   slug: kichinu
   date: 2024-05-25
   post_date: 2024-05-25

@@ -79,43 +79,59 @@
   youtube: "https://www.youtube.com/shorts/_oHBpBIZ7_Y"
 - num: 12
   name: アカヒメジ
+  name_en: Yellowfin goatfish
   image: /assets/ep12.jpg
   scientific: Mulloidichthys vanicolensis
   family: ヒメジ科
+  family_en: Goatfishes
   date: 2026-12-04 公開
+  youtube: "https://www.youtube.com/shorts/pjR7a2sMzYs"
 - num: 13
   name: フタスジリュウキュウスズメダイ
+  name_en: Reticulate dascyllus
   image: /assets/ep13.jpg
   scientific: Dascyllus reticulatus
   family: スズメダイ科
+  family_en: Damselfishes
   date: 2026-12-07 公開
+  youtube: "https://www.youtube.com/shorts/iaJg9cbLxt0"
 - num: 14
   name: バラハタ
+  name_en: Yellow-edged lyretail
   image: /assets/ep14.jpg
   scientific: Variola louti
   family: ハタ科
+  family_en: Sea basses
   date: 2026-12-09 公開
 - num: 15
   name: ニセフウライチョウチョウウオ
+  name_en: Lined butterflyfish
   image: /assets/ep15.jpg
   scientific: Chaetodon lineolatus
   family: チョウチョウウオ科
+  family_en: Butterflyfishes
   date: 2026-12-11 公開
 - num: 16
   name: ムスメハギ
+  name_en: Boomerang triggerfish
   image: /assets/ep16.jpg
   scientific: Sufflamen bursa
   family: モンガラカワハギ科
+  family_en: Triggerfishes
   date: 2026-12-14 公開
 - num: 17
   name: ロクセンスズメダイ
+  name_en: Scissortail sergeant
   image: /assets/ep17.jpg
   scientific: Abudefduf sexfasciatus
   family: スズメダイ科
+  family_en: Damselfishes
   date: 2026-12-16 公開
 - num: 18
   name: キイロハギ
+  name_en: Yellow tang
   image: /assets/ep18.jpg
   scientific: Zebrasoma flavescens
   family: ニザダイ科
+  family_en: Surgeonfishes
   date: 2026-12-18 公開
