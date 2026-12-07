@@ -4,6 +4,7 @@ title: ハモ
 num: 86
 name: ハモ
 scientific: Muraenesox cinereus
+name_en: Daggertooth pike conger
 classification: ウナギ目 ハモ科 ハモ属
 order: ウナギ目
 family: ハモ科
@@ -19,5 +20,7 @@ records:
   - date: 2023-08-30
     url: https://www.instagram.com/p/Cwkk7Y7PklV/
 ---
+
+分布:本州中部以南の沿岸に分布し、水深100m以浅（主に50m前後）の砂泥底に生息。河口域にも入る。食性:肉食性で、小型の底生魚類や甲殻類を主に捕食する
 
 頭を切り落としても噛み付いてくるほど生命力が強くて獰猛です。

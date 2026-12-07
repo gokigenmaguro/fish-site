@@ -4,6 +4,7 @@ title: マハタ
 num: 19
 name: マハタ
 scientific: Hyporthodus septemfasciatus
+name_en: Convict grouper
 classification: スズキ目 ハタ科 マハタ属
 order: スズキ目
 family: ハタ科

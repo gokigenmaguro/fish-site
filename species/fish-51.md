@@ -4,6 +4,7 @@ title: クロダイ
 num: 51
 name: クロダイ
 scientific: Acanthopagrus schlegelii
+name_en: Blackhead seabream
 classification: スズキ目 タイ科 クロダイ属
 order: スズキ目
 family: タイ科

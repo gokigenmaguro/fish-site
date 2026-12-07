@@ -4,6 +4,7 @@ title: オキエソ
 num: 8
 name: オキエソ
 scientific: Trachinocephalus myops
+name_en: Snakefish
 classification: ヒメ目 エソ科 オキエソ属
 order: ヒメ目
 family: エソ科
@@ -23,6 +24,6 @@ records:
     url: https://www.instagram.com/p/CI7i10Np7vI/
 ---
 
-分布:南日本 浅海の砂底や砂泥底にすむ。
+分布:南日本 浅海の砂底や砂泥底にすむ。食性:肉食性で、主に小魚や小型の甲殻類を捕食する
 
 世界で１属１種です。

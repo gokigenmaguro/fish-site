@@ -4,6 +4,7 @@ title: シイラ
 num: 9
 name: シイラ
 scientific: Coryphaena hippurus
+name_en: Common dolphinfish
 classification: スズキ目 シイラ科 シイラ属
 order: スズキ目
 family: シイラ科

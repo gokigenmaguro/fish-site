@@ -4,6 +4,7 @@ title: ナンヨウカイワリ
 num: 18
 name: ナンヨウカイワリ
 scientific: Ferdauia orthogrammus
+name_en: Island trevally
 classification: スズキ目 アジ科 ナンヨウカイワリ属
 order: スズキ目
 family: アジ科
@@ -20,7 +21,7 @@ records:
     url: https://www.instagram.com/p/Bqj7P0Enack/
 ---
 
-分布:伊豆諸島、相模湾以南の太平洋、日本海サンゴ礁域や沿岸域の浅所に生息する。
+分布:伊豆諸島、相模湾以南の太平洋、日本海サンゴ礁域や沿岸域の浅所に生息する。食性:肉食性で、小魚や甲殻類を捕食する
 
 食味:かなり美味。
 

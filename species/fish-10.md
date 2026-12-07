@@ -4,6 +4,7 @@ title: マトウダイ
 num: 10
 name: マトウダイ
 scientific: Zeus faber
+name_en: John dory
 classification: マトウダイ目 マトウダイ科 マトウダイ属
 order: マトウダイ目
 family: マトウダイ科

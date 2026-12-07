@@ -4,6 +4,7 @@ title: アイナメ
 num: 15
 name: アイナメ
 scientific: Hexagrammos otakii
+name_en: Fat greenling
 classification: スズキ目 アイナメ科 アイナメ属
 order: スズキ目
 family: アイナメ科

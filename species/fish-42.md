@@ -4,6 +4,7 @@ title: サヨリ
 num: 42
 name: サヨリ
 scientific: Hyporhamphus sajori
+name_en: Japanese halfbeak
 classification: ダツ目 サヨリ科 サヨリ属
 order: ダツ目
 family: サヨリ科

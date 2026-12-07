@@ -4,6 +4,7 @@ title: キツネメバル
 num: 49
 name: キツネメバル
 scientific: Sebastes vulpes
+name_en: Fox rockfish
 classification: スズキ目 メバル科 メバル属
 order: スズキ目
 family: メバル科

@@ -4,6 +4,7 @@ title: ゴンズイ
 num: 26
 name: ゴンズイ
 scientific: Plotosus lineatus
+name_en: Striped eel catfish
 classification: ナマズ目 ゴンズイ科 ゴンズイ属
 order: ナマズ目
 family: ゴンズイ科

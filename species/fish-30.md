@@ -4,6 +4,7 @@ title: カマスサワラ
 num: 30
 name: カマスサワラ
 scientific: Acanthocybium solandri
+name_en: Wahoo
 classification: スズキ目 サバ科 カマスサワラ属
 order: スズキ目
 family: サバ科

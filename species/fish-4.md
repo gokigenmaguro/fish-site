@@ -4,6 +4,7 @@ title: ショウサイフグ
 num: 4
 name: ショウサイフグ
 scientific: Takifugu snyderi
+name_en: Vermiculated puffer
 classification: フグ目 フグ科 トラフグ属
 order: フグ目
 family: フグ科

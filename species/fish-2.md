@@ -4,6 +4,7 @@ title: カタクチイワシ
 num: 2
 name: カタクチイワシ
 scientific: Engraulis japonicus
+name_en: Japanese anchovy
 classification: ニシン目 カタクチイワシ科 カタクチイワシ属
 order: ニシン目
 family: カタクチイワシ科

@@ -4,6 +4,7 @@ title: イトフエフキ
 num: 57
 name: イトフエフキ
 scientific: Lethrinus genivittatus
+name_en: Lancer
 classification: スズキ目 フエフキダイ科 フエフキダイ属
 order: スズキ目
 family: フエフキダイ科

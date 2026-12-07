@@ -4,6 +4,7 @@ title: ブリ
 num: 39
 name: ブリ
 scientific: Seriola quinqueradiata
+name_en: Japanese amberjack
 classification: スズキ目 アジ科 ブリ属
 order: スズキ目
 family: アジ科

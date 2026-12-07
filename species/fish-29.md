@@ -4,6 +4,7 @@ title: アカハタ
 num: 29
 name: アカハタ
 scientific: Epinephelus fasciatus
+name_en: Blacktip grouper
 classification: スズキ目 ハタ科 アカハタ属
 order: スズキ目
 family: ハタ科

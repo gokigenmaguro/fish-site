@@ -4,6 +4,7 @@ title: ホウボウ
 num: 17
 name: ホウボウ
 scientific: Chelidonichthys spinosus
+name_en: Spiny red gurnard
 classification: スズキ目 ホウボウ科 ホウボウ属
 order: スズキ目
 family: ホウボウ科

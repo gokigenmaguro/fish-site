@@ -4,6 +4,7 @@ title: アオハタ
 num: 24
 name: アオハタ
 scientific: Epinephelus awoara
+name_en: Yellow grouper
 classification: スズキ目 ハタ科 アカハタ属
 order: スズキ目
 family: ハタ科

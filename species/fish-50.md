@@ -4,6 +4,7 @@ title: ホウセキキントキ
 num: 50
 name: ホウセキキントキ
 scientific: Priacanthus hamrur
+name_en: Moontail bullseye
 classification: スズキ目 キントキダイ科 キントキダイ属
 order: スズキ目
 family: キントキダイ科

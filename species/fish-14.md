@@ -4,6 +4,7 @@ title: ヒラメ
 num: 14
 name: ヒラメ
 scientific: Paralichthys olivaceus
+name_en: Olive flounder
 classification: カレイ目 ヒラメ科 ヒラメ属
 order: カレイ目
 family: ヒラメ科

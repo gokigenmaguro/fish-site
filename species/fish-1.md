@@ -4,6 +4,7 @@ title: サワラ
 num: 1
 name: サワラ
 scientific: Scomberomorus niphonius
+name_en: Japanese Spanish mackerel
 classification: スズキ目 サバ科 サワラ属
 order: スズキ目
 family: サバ科

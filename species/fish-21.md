@@ -4,6 +4,7 @@ title: シロサバフグ
 num: 21
 name: シロサバフグ
 scientific: Lagocephalus spadiceus
+name_en: Half-smooth golden pufferfish
 classification: フグ目 フグ科 サバフグ属
 order: フグ目
 family: フグ科

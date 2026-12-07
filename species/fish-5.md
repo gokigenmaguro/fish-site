@@ -4,6 +4,7 @@ title: トラフグ
 num: 5
 name: トラフグ
 scientific: Takifugu rubripes
+name_en: Japanese pufferfish
 classification: フグ目 フグ科 トラフグ属
 order: フグ目
 family: フグ科

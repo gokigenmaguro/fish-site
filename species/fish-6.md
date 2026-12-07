@@ -4,6 +4,7 @@ title: カサゴ
 num: 6
 name: カサゴ
 scientific: Sebastiscus marmoratus
+name_en: False kelpfish
 classification: スズキ目 メバル科 カサゴ属
 order: スズキ目
 family: メバル科

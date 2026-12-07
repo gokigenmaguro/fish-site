@@ -4,6 +4,7 @@ title: アオリイカ
 num: 71
 name: アオリイカ
 scientific: Sepioteuthis sp.
+name_en: Bigfin reef squid
 classification: ツツイカ目 ヤリイカ科 アオリイカ属
 order: ツツイカ目
 family: ヤリイカ科
@@ -30,5 +31,7 @@ records:
   - date: 2023-04-07
     url: https://www.instagram.com/p/Cqu7gFpPfuN/
 ---
+
+分布:日本では北海道以南の沿岸に分布し、特に太平洋側は鹿島灘以南、日本海側は福井県以南に多い。水深20〜100mほどの沿岸の岩礁帯に生息し、春〜夏には産卵のため浅場に接岸する食性:肉食性で、イワシやアジなどの小魚のほか、エビやシャコ類などの甲殻類も捕食する
 
 アオリイカの寿命は1年です。

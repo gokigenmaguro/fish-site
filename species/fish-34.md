@@ -4,6 +4,7 @@ title: トラギス
 num: 34
 name: トラギス
 scientific: Parapercis pulchella
+name_en: Harlequin sandsmelt
 classification: スズキ目 トラギス科 トラギス属
 order: スズキ目
 family: トラギス科
@@ -19,6 +20,6 @@ records:
     url: https://www.instagram.com/p/B5Onf8eJGtY/
 ---
 
-分布:新潟県、千葉県から九州南岸までの各地沿岸、伊豆諸島
+分布:新潟県、千葉県から九州南岸までの各地沿岸、伊豆諸島食性:肉食性で、甲殻類やゴカイ類などの底生動物や小魚を捕食する
 
 鮮やかな赤い体色と頭部にある青い横帯が特徴的。上品な白身で天ぷらなどに向いている。

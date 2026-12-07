@@ -4,6 +4,7 @@ title: キチヌ
 num: 88
 name: キチヌ
 scientific: Acanthopagrus latus
+name_en: Yellowfin seabream
 order: スズキ目
 family: タイ科
 genus: クロダイ属
@@ -19,6 +20,8 @@ photos:
   - src: /assets/kichinu3.jpg
     caption: メジャー計測（約39cm）
 ---
+
+分布:千葉県から九州南岸までの沿岸と瀬戸内海に分布し、内湾や河口の汽水域に多く生息する。食性:雑食性で、貝類や甲殻類、多毛類、小魚のほか海藻も食べる
 
 ### 見分け方
 

@@ -4,6 +4,7 @@ title: ゴマサバ
 num: 3
 name: ゴマサバ
 scientific: Scomber australasicus
+name_en: Blue mackerel
 classification: スズキ目 サバ科 サバ属
 order: スズキ目
 family: サバ科

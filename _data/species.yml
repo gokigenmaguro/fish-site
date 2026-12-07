@@ -1,4 +1,3 @@
-# 釣魚図鑑（Instagram）の魚種データ。スプレッドシート「釣魚図鑑データ」から生成（2026-12-03）
 - num: 1
   name: サワラ
   scientific: Scomberomorus niphonius
@@ -10,6 +9,7 @@
   latest_date: 2018-10-08
   image: /assets/species/fish-1/01.jpg
   url: /species/fish-1.html
+  name_en: Japanese Spanish mackerel
 - num: 2
   name: カタクチイワシ
   scientific: Engraulis japonicus
@@ -21,6 +21,7 @@
   latest_date: 2018-10-08
   image: /assets/species/fish-2/01.jpg
   url: /species/fish-2.html
+  name_en: Japanese anchovy
 - num: 3
   name: ゴマサバ
   scientific: Scomber australasicus
@@ -32,6 +33,7 @@
   latest_date: 2018-10-09
   image: /assets/species/fish-3/01.jpg
   url: /species/fish-3.html
+  name_en: Blue mackerel
 - num: 4
   name: ショウサイフグ
   scientific: Takifugu snyderi
@@ -43,6 +45,7 @@
   latest_date: 2018-10-11
   image: /assets/species/fish-4/01.jpg
   url: /species/fish-4.html
+  name_en: Vermiculated puffer
 - num: 5
   name: トラフグ
   scientific: Takifugu rubripes
@@ -54,6 +57,7 @@
   latest_date: 2018-10-12
   image: /assets/species/fish-5/01.jpg
   url: /species/fish-5.html
+  name_en: Japanese pufferfish
 - num: 6
   name: カサゴ
   scientific: Sebastiscus marmoratus
@@ -65,6 +69,7 @@
   latest_date: 2021-02-16
   image: /assets/species/fish-6/01.jpg
   url: /species/fish-6.html
+  name_en: False kelpfish
 - num: 7
   name: カワハギ
   scientific: Stephanolepis cirrhifer
@@ -76,6 +81,7 @@
   latest_date: 2018-10-13
   image: /assets/species/fish-7/01.jpg
   url: /species/fish-7.html
+  name_en: Threadsail filefish
 - num: 8
   name: オキエソ
   scientific: Trachinocephalus myops
@@ -87,6 +93,7 @@
   latest_date: 2020-12-17
   image: /assets/species/fish-8/01.jpg
   url: /species/fish-8.html
+  name_en: Snakefish
 - num: 9
   name: シイラ
   scientific: Coryphaena hippurus
@@ -98,6 +105,7 @@
   latest_date: 2018-10-15
   image: /assets/species/fish-9/01.jpg
   url: /species/fish-9.html
+  name_en: Common dolphinfish
 - num: 10
   name: マトウダイ
   scientific: Zeus faber
@@ -109,6 +117,7 @@
   latest_date: 2018-10-25
   image: /assets/species/fish-10/01.jpg
   url: /species/fish-10.html
+  name_en: John dory
 - num: 11
   name: クロソイ
   scientific: Sebastes schlegelii
@@ -120,6 +129,7 @@
   latest_date: 2018-10-30
   image: /assets/species/fish-11/01.jpg
   url: /species/fish-11.html
+  name_en: Korean rockfish
 - num: 12
   name: ムラソイ
   scientific: Sebastes pachycephalus
@@ -131,6 +141,7 @@
   latest_date: 2020-10-26
   image: /assets/species/fish-12/01.jpg
   url: /species/fish-12.html
+  name_en: Brassblotched rockfish
 - num: 13
   name: エゾメバル
   scientific: Sebastes taczanowskii
@@ -142,6 +153,7 @@
   latest_date: 2018-11-02
   image: /assets/species/fish-13/01.jpg
   url: /species/fish-13.html
+  name_en: White-edged rockfish
 - num: 14
   name: ヒラメ
   scientific: Paralichthys olivaceus
@@ -153,6 +165,7 @@
   latest_date: 2023-10-21
   image: /assets/species/fish-14/01.jpg
   url: /species/fish-14.html
+  name_en: Olive flounder
 - num: 15
   name: アイナメ
   scientific: Hexagrammos otakii
@@ -164,6 +177,7 @@
   latest_date: 2018-11-09
   image: /assets/species/fish-15/01.jpg
   url: /species/fish-15.html
+  name_en: Fat greenling
 - num: 16
   name: オウゴンムラソイ
   scientific: Sebastes nudus
@@ -186,6 +200,7 @@
   latest_date: 2022-10-12
   image: /assets/species/fish-17/01.jpg
   url: /species/fish-17.html
+  name_en: Spiny red gurnard
 - num: 18
   name: ナンヨウカイワリ
   scientific: Ferdauia orthogrammus
@@ -197,6 +212,7 @@
   latest_date: 2018-11-24
   image: /assets/species/fish-18/01.jpg
   url: /species/fish-18.html
+  name_en: Island trevally
 - num: 19
   name: マハタ
   scientific: Hyporthodus septemfasciatus
@@ -208,6 +224,7 @@
   latest_date: 2018-12-19
   image: /assets/species/fish-19/01.jpg
   url: /species/fish-19.html
+  name_en: Convict grouper
 - num: 20
   name: マエソ
   scientific: Saurida macrolepis
@@ -219,6 +236,7 @@
   latest_date: 2018-12-21
   image: /assets/species/fish-20/01.jpg
   url: /species/fish-20.html
+  name_en: Large-scale grinner
 - num: 21
   name: シロサバフグ
   scientific: Lagocephalus spadiceus
@@ -230,6 +248,7 @@
   latest_date: 2021-10-18
   image: /assets/species/fish-21/01.jpg
   url: /species/fish-21.html
+  name_en: Half-smooth golden pufferfish
 - num: 22
   name: カンパチ
   scientific: Seriola dumerili
@@ -241,6 +260,7 @@
   latest_date: 2018-12-25
   image: /assets/species/fish-22/01.jpg
   url: /species/fish-22.html
+  name_en: Greater amberjack
 - num: 23
   name: コノシロ
   scientific: Konosirus punctatus
@@ -252,6 +272,7 @@
   latest_date: 2018-12-28
   image: /assets/species/fish-23/01.jpg
   url: /species/fish-23.html
+  name_en: Dotted gizzard shad
 - num: 24
   name: アオハタ
   scientific: Epinephelus awoara
@@ -263,6 +284,7 @@
   latest_date: 2019-04-11
   image: /assets/species/fish-24/01.jpg
   url: /species/fish-24.html
+  name_en: Yellow grouper
 - num: 25
   name: アカエソ
   scientific: Synodus ulae
@@ -274,6 +296,7 @@
   latest_date: 2019-02-15
   image: /assets/species/fish-25/01.jpg
   url: /species/fish-25.html
+  name_en: Red lizard fish
 - num: 26
   name: ゴンズイ
   scientific: Plotosus lineatus
@@ -285,6 +308,7 @@
   latest_date: 2019-02-16
   image: /assets/species/fish-26/01.jpg
   url: /species/fish-26.html
+  name_en: Striped eel catfish
 - num: 27
   name: マダラ
   scientific: Gadus macrocephalus
@@ -296,6 +320,7 @@
   latest_date: 2019-05-02
   image: /assets/species/fish-27/01.jpg
   url: /species/fish-27.html
+  name_en: Pacific cod
 - num: 28
   name: マダイ
   scientific: Pagrus major
@@ -307,6 +332,7 @@
   latest_date: 2023-02-09
   image: /assets/species/fish-28/01.jpg
   url: /species/fish-28.html
+  name_en: Red seabream
 - num: 29
   name: アカハタ
   scientific: Epinephelus fasciatus
@@ -318,6 +344,7 @@
   latest_date: 2020-10-22
   image: /assets/species/fish-29/01.jpg
   url: /species/fish-29.html
+  name_en: Blacktip grouper
 - num: 30
   name: カマスサワラ
   scientific: Acanthocybium solandri
@@ -329,6 +356,7 @@
   latest_date: 2020-06-14
   image: /assets/species/fish-30/01.jpg
   url: /species/fish-30.html
+  name_en: Wahoo
 - num: 31
   name: マルソウダ
   scientific: Auxis rochei
@@ -340,6 +368,7 @@
   latest_date: 2019-09-26
   image: /assets/species/fish-31/01.jpg
   url: /species/fish-31.html
+  name_en: Bullet tuna
 - num: 32
   name: メイチダイ
   scientific: Gymnocranius griseus
@@ -351,6 +380,7 @@
   latest_date: 2019-11-13
   image: /assets/species/fish-32/01.jpg
   url: /species/fish-32.html
+  name_en: Grey large-eye bream
 - num: 33
   name: タマガシラ
   scientific: Scolopsis bimaculata
@@ -362,6 +392,7 @@
   latest_date: 2019-11-22
   image: /assets/species/fish-33/01.jpg
   url: /species/fish-33.html
+  name_en: Thumbprint monocle bream
 - num: 34
   name: トラギス
   scientific: Parapercis pulchella
@@ -373,6 +404,7 @@
   latest_date: 2019-11-23
   image: /assets/species/fish-34/01.jpg
   url: /species/fish-34.html
+  name_en: Harlequin sandsmelt
 - num: 35
   name: イシガキダイ
   scientific: Oplegnathus punctatus
@@ -384,6 +416,7 @@
   latest_date: 2019-12-26
   image: /assets/species/fish-35/01.jpg
   url: /species/fish-35.html
+  name_en: Spotted knifejaw
 - num: 36
   name: マハタモドキ
   scientific: Hyporthodus octofasciatus
@@ -395,6 +428,7 @@
   latest_date: 2020-12-07
   image: /assets/species/fish-36/01.jpg
   url: /species/fish-36.html
+  name_en: Eightbar grouper
 - num: 37
   name: ユメカサゴ
   scientific: Helicolenus hilgendorfi
@@ -406,6 +440,7 @@
   latest_date: 2020-01-20
   image: /assets/species/fish-37/01.jpg
   url: /species/fish-37.html
+  name_en: Hilgendorf's saucord
 - num: 38
   name: シロメバル
   scientific: Sebastes cheni
@@ -417,6 +452,7 @@
   latest_date: 2020-01-24
   image: /assets/species/fish-38/01.jpg
   url: /species/fish-38.html
+  name_en: Japanese white seaperch
 - num: 39
   name: ブリ
   scientific: Seriola quinqueradiata
@@ -428,6 +464,7 @@
   latest_date: 2023-08-07
   image: /assets/species/fish-39/01.jpg
   url: /species/fish-39.html
+  name_en: Japanese amberjack
 - num: 40
   name: クロメバル
   scientific: Sebastes ventricosus
@@ -439,6 +476,7 @@
   latest_date: 2020-02-19
   image: /assets/species/fish-40/01.jpg
   url: /species/fish-40.html
+  name_en: Japanese black seaperch
 - num: 41
   name: ヤマトカマス
   scientific: Sphyraena japonica
@@ -450,6 +488,7 @@
   latest_date: 2020-02-25
   image: /assets/species/fish-41/01.jpg
   url: /species/fish-41.html
+  name_en: Japanese barracuda
 - num: 42
   name: サヨリ
   scientific: Hyporhamphus sajori
@@ -461,6 +500,7 @@
   latest_date: 2020-04-19
   image: /assets/species/fish-42/01.jpg
   url: /species/fish-42.html
+  name_en: Japanese halfbeak
 - num: 43
   name: テリエビス
   scientific: Sargocentron ittodai
@@ -472,6 +512,7 @@
   latest_date: 2020-04-21
   image: /assets/species/fish-43/01.jpg
   url: /species/fish-43.html
+  name_en: Samurai squirrelfish
 - num: 44
   name: コトヒキ
   scientific: Terapon jarbua
@@ -483,6 +524,7 @@
   latest_date: 2020-10-14
   image: /assets/species/fish-44/01.jpg
   url: /species/fish-44.html
+  name_en: Jarbua terapon
 - num: 45
   name: タチウオ
   scientific: Trichiurus lepturus
@@ -494,6 +536,7 @@
   latest_date: 2026-08-29
   image: /assets/species/fish-45/01.jpg
   url: /species/fish-45.html
+  name_en: Largehead hairtail
 - num: 46
   name: マサバ
   scientific: Scomber japonicus
@@ -505,6 +548,7 @@
   latest_date: 2020-06-01
   image: /assets/species/fish-46/01.jpg
   url: /species/fish-46.html
+  name_en: Chub mackerel
 - num: 47
   name: シマアジ
   scientific: Pseudocaranx dentex
@@ -516,6 +560,7 @@
   latest_date: 2020-06-09
   image: /assets/species/fish-47/01.jpg
   url: /species/fish-47.html
+  name_en: White trevally
 - num: 48
   name: チゴダラ
   scientific: Physiculus maximowiczi
@@ -527,6 +572,7 @@
   latest_date: 2020-06-11
   image: /assets/species/fish-48/01.jpg
   url: /species/fish-48.html
+  name_en: Japanese codling
 - num: 49
   name: キツネメバル
   scientific: Sebastes vulpes
@@ -538,6 +584,7 @@
   latest_date: 2020-07-27
   image: /assets/species/fish-49/01.jpg
   url: /species/fish-49.html
+  name_en: Fox rockfish
 - num: 50
   name: ホウセキキントキ
   scientific: Priacanthus hamrur
@@ -549,6 +596,7 @@
   latest_date: 2020-07-31
   image: /assets/species/fish-50/01.jpg
   url: /species/fish-50.html
+  name_en: Moontail bullseye
 - num: 51
   name: クロダイ
   scientific: Acanthopagrus schlegelii
@@ -560,6 +608,7 @@
   latest_date: 2023-09-30
   image: /assets/species/fish-51/01.jpg
   url: /species/fish-51.html
+  name_en: Blackhead seabream
 - num: 52
   name: マゴチ
   scientific: Platycephalus sp. 2
@@ -571,6 +620,7 @@
   latest_date: 2022-09-12
   image: /assets/species/fish-52/01.jpg
   url: /species/fish-52.html
+  name_en: Flathead
 - num: 53
   name: ダイナンウミヘビ
   scientific: Ophisurus macrorhynchos
@@ -593,6 +643,7 @@
   latest_date: 2021-10-14
   image: /assets/species/fish-54/01.jpg
   url: /species/fish-54.html
+  name_en: Japanese jack mackerel
 - num: 55
   name: アカメバル
   scientific: Sebastes inermis
@@ -604,6 +655,7 @@
   latest_date: 2020-09-12
   image: /assets/species/fish-55/01.jpg
   url: /species/fish-55.html
+  name_en: Dark-banded rockfish
 - num: 56
   name: マハゼ
   scientific: Acanthogobius flavimanus
@@ -615,6 +667,7 @@
   latest_date: 2020-10-16
   image: /assets/species/fish-56/01.jpg
   url: /species/fish-56.html
+  name_en: Yellowfin goby
 - num: 57
   name: イトフエフキ
   scientific: Lethrinus genivittatus
@@ -626,6 +679,7 @@
   latest_date: 2020-11-07
   image: /assets/species/fish-57/01.jpg
   url: /species/fish-57.html
+  name_en: Lancer
 - num: 58
   name: ソコイトヨリ
   scientific: Nemipterus bathybius
@@ -637,6 +691,7 @@
   latest_date: 2020-11-09
   image: /assets/species/fish-58/01.jpg
   url: /species/fish-58.html
+  name_en: Yellowbelly threadfin bream
 - num: 59
   name: オオモンハタ
   scientific: Epinephelus areolatus
@@ -648,6 +703,7 @@
   latest_date: 2020-11-18
   image: /assets/species/fish-59/01.jpg
   url: /species/fish-59.html
+  name_en: Areolate grouper
 - num: 60
   name: ムツ
   scientific: Scombrops boops
@@ -659,6 +715,7 @@
   latest_date: 2021-02-10
   image: /assets/species/fish-60/01.jpg
   url: /species/fish-60.html
+  name_en: Gnomefish
 - num: 61
   name: サクラダイ
   scientific: Sacura margaritacea
@@ -670,6 +727,7 @@
   latest_date: 2021-04-21
   image: /assets/species/fish-61/01.jpg
   url: /species/fish-61.html
+  name_en: Cherry anthias
 - num: 62
   name: ムシガレイ
   scientific: Eopsetta grigorjewi
@@ -681,6 +739,7 @@
   latest_date: 2021-05-10
   image: /assets/species/fish-62/01.jpg
   url: /species/fish-62.html
+  name_en: Shotted halibut
 - num: 63
   name: キダイ
   scientific: Dentex hypselosomus
@@ -692,6 +751,7 @@
   latest_date: 2022-09-15
   image: /assets/species/fish-63/01.jpg
   url: /species/fish-63.html
+  name_en: Yellowback sea-bream
 - num: 64
   name: アカカマス
   scientific: Sphyraena pinguis
@@ -703,6 +763,7 @@
   latest_date: 2021-10-07
   image: /assets/species/fish-64/01.jpg
   url: /species/fish-64.html
+  name_en: Red barracuda
 - num: 65
   name: スズキ
   scientific: Lateolabrax japonicus
@@ -714,6 +775,7 @@
   latest_date: 2023-01-27
   image: /assets/species/fish-65/01.jpg
   url: /species/fish-65.html
+  name_en: Japanese seabass
 - num: 66
   name: イトヨリダイ
   scientific: Nemipterus japonicus
@@ -725,6 +787,7 @@
   latest_date: 2022-11-01
   image: /assets/species/fish-66/01.jpg
   url: /species/fish-66.html
+  name_en: Japanese threadfin bream
 - num: 67
   name: ホウセキハタ
   scientific: Epinephelus chlorostigma
@@ -736,6 +799,7 @@
   latest_date: 2022-06-29
   image: /assets/species/fish-67/01.jpg
   url: /species/fish-67.html
+  name_en: Brownspotted grouper
 - num: 68
   name: アイカジカ
   scientific: Gymnocanthus intermedius
@@ -747,6 +811,7 @@
   latest_date: 2022-08-01
   image: /assets/species/fish-68/01.jpg
   url: /species/fish-68.html
+  name_en: Intermediate staghorn sculpin
 - num: 69
   name: テンジクタチ
   scientific: Trichiurus sp. 2
@@ -758,6 +823,7 @@
   latest_date: 2023-09-28
   image: /assets/species/fish-69/01.jpg
   url: /species/fish-69.html
+  name_en: Largehead hairtail
 - num: 70
   name: クロタチカマス
   scientific: Gempylus serpens
@@ -769,6 +835,7 @@
   latest_date: 2022-10-04
   image: /assets/species/fish-70/01.jpg
   url: /species/fish-70.html
+  name_en: Snake mackerel
 - num: 71
   name: アオリイカ
   scientific: Sepioteuthis sp.
@@ -780,6 +847,7 @@
   latest_date: 2023-04-07
   image: /assets/species/fish-71/01.jpg
   url: /species/fish-71.html
+  name_en: Bigfin reef squid
 - num: 72
   name: ニラミアマダイ
   scientific: Opistognathus iyonis
@@ -791,6 +859,7 @@
   latest_date: 2022-12-21
   image: /assets/species/fish-72/01.jpg
   url: /species/fish-72.html
+  name_en: Iyo jawfish
 - num: 73
   name: アカイカ
   scientific: Ommastrephes bartramii
@@ -802,6 +871,7 @@
   latest_date: 2023-03-20
   image: /assets/species/fish-73/01.jpg
   url: /species/fish-73.html
+  name_en: Neon flying squid
 - num: 74
   name: マルアジ
   scientific: Decapterus maruadsi
@@ -813,6 +883,7 @@
   latest_date: 2023-04-02
   image: /assets/species/fish-74/01.jpg
   url: /species/fish-74.html
+  name_en: Japanese scad
 - num: 75
   name: メアジ
   scientific: Selar crumenophthalmus
@@ -824,6 +895,7 @@
   latest_date: 2023-04-10
   image: /assets/species/fish-75/01.jpg
   url: /species/fish-75.html
+  name_en: Bigeye scad
 - num: 76
   name: ホッケ
   scientific: Pleurogrammus azonus
@@ -835,6 +907,7 @@
   latest_date: 2023-04-24
   image: /assets/species/fish-76/01.jpg
   url: /species/fish-76.html
+  name_en: Okhotsk atka mackerel
 - num: 77
   name: バラハタ
   scientific: Variola louti
@@ -847,6 +920,7 @@
   image: /assets/species/fish-77/01.jpg
   url: /species/fish-77.html
   analyzer: 14
+  name_en: Yellow-edged lyretail
 - num: 78
   name: カンモンハタ
   scientific: Epinephelus merra
@@ -858,6 +932,7 @@
   latest_date: 2023-06-18
   image: /assets/species/fish-78/01.jpg
   url: /species/fish-78.html
+  name_en: Honeycomb grouper
 - num: 79
   name: テンジクダツ
   scientific: Tylosurus acus melanotus
@@ -869,9 +944,10 @@
   latest_date: 2023-06-27
   image: /assets/species/fish-79/01.jpg
   url: /species/fish-79.html
+  name_en: Keel-jawed needlefish
 - num: 80
   name: キヌベラ
-  scientific: Thalassoma cupido
+  scientific: Thalassoma purpureum
   classification: スズキ目 ベラ科 ニシキベラ属
   family: ベラ科
   slug: fish-80
@@ -880,6 +956,7 @@
   latest_date: 2023-06-29
   image: /assets/species/fish-80/01.jpg
   url: /species/fish-80.html
+  name_en: Surge wrasse
 - num: 81
   name: フエフキダイ
   name_en: Chinese emperor

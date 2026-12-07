@@ -4,6 +4,7 @@ title: テリエビス
 num: 43
 name: テリエビス
 scientific: Sargocentron ittodai
+name_en: Samurai squirrelfish
 classification: キンメダイ目 イットウダイ科 イットウダイ属
 order: キンメダイ目
 family: イットウダイ科

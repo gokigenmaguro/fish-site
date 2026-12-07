@@ -4,6 +4,7 @@ title: ムラソイ
 num: 12
 name: ムラソイ
 scientific: Sebastes pachycephalus
+name_en: Brassblotched rockfish
 classification: スズキ目 メバル科 メバル属
 order: スズキ目
 family: メバル科

@@ -4,6 +4,7 @@ title: マゴチ
 num: 52
 name: マゴチ
 scientific: Platycephalus sp. 2
+name_en: Flathead
 classification: スズキ目 コチ科 コチ属
 order: スズキ目
 family: コチ科

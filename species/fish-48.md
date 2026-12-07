@@ -4,6 +4,7 @@ title: チゴダラ
 num: 48
 name: チゴダラ
 scientific: Physiculus maximowiczi
+name_en: Japanese codling
 classification: タラ目 チゴダラ科 チゴダラ属
 order: タラ目
 family: チゴダラ科

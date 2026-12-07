@@ -4,6 +4,7 @@ title: メイチダイ
 num: 32
 name: メイチダイ
 scientific: Gymnocranius griseus
+name_en: Grey large-eye bream
 classification: スズキ目 フエフキダイ科 メイチダイ属
 order: スズキ目
 family: フエフキダイ科

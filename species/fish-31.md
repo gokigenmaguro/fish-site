@@ -4,6 +4,7 @@ title: マルソウダ
 num: 31
 name: マルソウダ
 scientific: Auxis rochei
+name_en: Bullet tuna
 classification: スズキ目 サバ科 ソウダガツオ属
 order: スズキ目
 family: サバ科

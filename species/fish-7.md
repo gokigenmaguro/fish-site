@@ -4,6 +4,7 @@ title: カワハギ
 num: 7
 name: カワハギ
 scientific: Stephanolepis cirrhifer
+name_en: Threadsail filefish
 classification: フグ目 カワハギ科 カワハギ属
 order: フグ目
 family: カワハギ科

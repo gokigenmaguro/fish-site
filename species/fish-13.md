@@ -4,6 +4,7 @@ title: エゾメバル
 num: 13
 name: エゾメバル
 scientific: Sebastes taczanowskii
+name_en: White-edged rockfish
 classification: スズキ目 メバル科 メバル属
 order: スズキ目
 family: メバル科

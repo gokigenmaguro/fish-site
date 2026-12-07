@@ -4,6 +4,7 @@ title: クロソイ
 num: 11
 name: クロソイ
 scientific: Sebastes schlegelii
+name_en: Korean rockfish
 classification: スズキ目 メバル科 メバル属
 order: スズキ目
 family: メバル科

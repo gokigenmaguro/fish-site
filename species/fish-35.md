@@ -4,6 +4,7 @@ title: イシガキダイ
 num: 35
 name: イシガキダイ
 scientific: Oplegnathus punctatus
+name_en: Spotted knifejaw
 classification: スズキ目 イシダイ科 イシダイ属
 order: スズキ目
 family: イシダイ科

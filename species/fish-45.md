@@ -4,6 +4,7 @@ title: タチウオ
 num: 45
 name: タチウオ
 scientific: Trichiurus lepturus
+name_en: Largehead hairtail
 classification: スズキ目 タチウオ科 タチウオ属
 order: スズキ目
 family: タチウオ科
