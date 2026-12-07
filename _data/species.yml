@@ -84,7 +84,7 @@
   name_en: Threadsail filefish
 - num: 8
   name: オキエソ
-  scientific: Trachinocephalus myops
+  scientific: Trachinocephalus trachinus
   classification: ヒメ目 エソ科 オキエソ属
   family: エソ科
   slug: fish-8
@@ -299,7 +299,7 @@
   name_en: Red lizard fish
 - num: 26
   name: ゴンズイ
-  scientific: Plotosus lineatus
+  scientific: Plotosus japonicus
   classification: ナマズ目 ゴンズイ科 ゴンズイ属
   family: ゴンズイ科
   slug: fish-26
@@ -308,7 +308,7 @@
   latest_date: 2019-02-16
   image: /assets/species/fish-26/01.jpg
   url: /species/fish-26.html
-  name_en: Striped eel catfish
+  name_en: Japanese striped eel-catfish
 - num: 27
   name: マダラ
   scientific: Gadus macrocephalus
@@ -383,7 +383,7 @@
   name_en: Grey large-eye bream
 - num: 33
   name: タマガシラ
-  scientific: Scolopsis bimaculata
+  scientific: Parascolopsis inermis
   classification: スズキ目 イトヨリダイ科 タマガシラ属
   family: イトヨリダイ科
   slug: fish-33
@@ -392,7 +392,7 @@
   latest_date: 2019-11-22
   image: /assets/species/fish-33/01.jpg
   url: /species/fish-33.html
-  name_en: Thumbprint monocle bream
+  name_en: Unarmed dwarf monocle bream
 - num: 34
   name: トラギス
   scientific: Parapercis pulchella
@@ -431,7 +431,7 @@
   name_en: Eightbar grouper
 - num: 37
   name: ユメカサゴ
-  scientific: Helicolenus hilgendorfi
+  scientific: Helicolenus hilgendorfii
   classification: スズキ目 メバル科 ユメカサゴ属
   family: メバル科
   slug: fish-37
@@ -479,7 +479,7 @@
   name_en: Japanese black seaperch
 - num: 41
   name: ヤマトカマス
-  scientific: Sphyraena japonica
+  scientific: Sphyraena sp.
   classification: スズキ目 カマス科 カマス属
   family: カマス科
   slug: fish-41
@@ -548,7 +548,7 @@
   latest_date: 2020-06-01
   image: /assets/species/fish-46/01.jpg
   url: /species/fish-46.html
-  name_en: Chub mackerel
+  name_en: Pacific chub mackerel
 - num: 47
   name: シマアジ
   scientific: Pseudocaranx dentex
@@ -563,7 +563,7 @@
   name_en: White trevally
 - num: 48
   name: チゴダラ
-  scientific: Physiculus maximowiczi
+  scientific: Physiculus japonicus
   classification: タラ目 チゴダラ科 チゴダラ属
   family: チゴダラ科
   slug: fish-48
@@ -584,7 +584,7 @@
   latest_date: 2020-07-27
   image: /assets/species/fish-49/01.jpg
   url: /species/fish-49.html
-  name_en: Fox rockfish
+  name_en: Fox jacopever
 - num: 50
   name: ホウセキキントキ
   scientific: Priacanthus hamrur
@@ -679,7 +679,7 @@
   latest_date: 2020-11-07
   image: /assets/species/fish-57/01.jpg
   url: /species/fish-57.html
-  name_en: Lancer
+  name_en: Longspine emperor
 - num: 58
   name: ソコイトヨリ
   scientific: Nemipterus bathybius
@@ -790,7 +790,7 @@
   name_en: Japanese threadfin bream
 - num: 67
   name: ホウセキハタ
-  scientific: Epinephelus chlorostigma
+  scientific: Epinephelus japonicus
   classification: スズキ目 ハタ科 アカハタ属
   family: ハタ科
   slug: fish-67
@@ -935,7 +935,7 @@
   name_en: Honeycomb grouper
 - num: 79
   name: テンジクダツ
-  scientific: Tylosurus acus melanotus
+  scientific: Tylosurus melanotus
   classification: ダツ目 ダツ科 テンジクダツ属
   family: ダツ科
   slug: fish-79
@@ -944,7 +944,7 @@
   latest_date: 2023-06-27
   image: /assets/species/fish-79/01.jpg
   url: /species/fish-79.html
-  name_en: Keel-jawed needlefish
+  name_en: Keeljaw needlefish
 - num: 80
   name: キヌベラ
   scientific: Thalassoma purpureum
@@ -986,7 +986,7 @@
 - num: 83
   name: キュウセン
   name_en: Multicolorfin rainbowfish
-  scientific: Halichoeres poecilopterus
+  scientific: Parajulis poecilepterus
   classification: スズキ目 ベラ科 キュウセン属
   family: ベラ科
   family_en: Wrasses

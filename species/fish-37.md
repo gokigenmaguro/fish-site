@@ -3,7 +3,7 @@ layout: species
 title: ユメカサゴ
 num: 37
 name: ユメカサゴ
-scientific: Helicolenus hilgendorfi
+scientific: Helicolenus hilgendorfii
 name_en: Hilgendorf's saucord
 classification: スズキ目 メバル科 ユメカサゴ属
 order: スズキ目

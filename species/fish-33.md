@@ -3,8 +3,8 @@ layout: species
 title: タマガシラ
 num: 33
 name: タマガシラ
-scientific: Scolopsis bimaculata
-name_en: Thumbprint monocle bream
+scientific: Parascolopsis inermis
+name_en: Unarmed dwarf monocle bream
 classification: スズキ目 イトヨリダイ科 タマガシラ属
 order: スズキ目
 family: イトヨリダイ科

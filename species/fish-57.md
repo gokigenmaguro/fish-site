@@ -4,7 +4,7 @@ title: イトフエフキ
 num: 57
 name: イトフエフキ
 scientific: Lethrinus genivittatus
-name_en: Lancer
+name_en: Longspine emperor
 classification: スズキ目 フエフキダイ科 フエフキダイ属
 order: スズキ目
 family: フエフキダイ科

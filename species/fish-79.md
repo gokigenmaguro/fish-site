@@ -3,8 +3,8 @@ layout: species
 title: テンジクダツ
 num: 79
 name: テンジクダツ
-scientific: Tylosurus acus melanotus
-name_en: Keel-jawed needlefish
+scientific: Tylosurus melanotus
+name_en: Keeljaw needlefish
 classification: ダツ目 ダツ科 テンジクダツ属
 order: ダツ目
 family: ダツ科

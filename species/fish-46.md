@@ -4,7 +4,7 @@ title: マサバ
 num: 46
 name: マサバ
 scientific: Scomber japonicus
-name_en: Chub mackerel
+name_en: Pacific chub mackerel
 classification: スズキ目 サバ科 サバ属
 order: スズキ目
 family: サバ科

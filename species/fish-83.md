@@ -3,7 +3,7 @@ layout: species
 title: キュウセン
 num: 83
 name: キュウセン
-scientific: Halichoeres poecilopterus
+scientific: Parajulis poecilepterus
 name_en: Multicolorfin rainbowfish
 classification: スズキ目 ベラ科 キュウセン属
 order: スズキ目

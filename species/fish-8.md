@@ -3,7 +3,7 @@ layout: species
 title: オキエソ
 num: 8
 name: オキエソ
-scientific: Trachinocephalus myops
+scientific: Trachinocephalus trachinus
 name_en: Snakefish
 classification: ヒメ目 エソ科 オキエソ属
 order: ヒメ目

@@ -3,7 +3,7 @@ layout: species
 title: ヤマトカマス
 num: 41
 name: ヤマトカマス
-scientific: Sphyraena japonica
+scientific: Sphyraena sp.
 name_en: Japanese barracuda
 classification: スズキ目 カマス科 カマス属
 order: スズキ目
