@@ -5,6 +5,7 @@ permalink: /analyzer/ep1/
 num: 1
 name: ホウライヒメジ
 scientific: Parupeneus ciliatus
+name_en: Blacksaddle goatfish
 family: ヒメジ科
 image: /assets/ep01.jpg
 date: "公開済み"

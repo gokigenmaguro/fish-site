@@ -5,6 +5,7 @@ permalink: /analyzer/ep6/
 num: 6
 name: アジアコショウダイ幼魚
 scientific: Plectorhinchus picus
+name_en: Dotted sweetlips
 family: イサキ科
 image: /assets/ep06.jpg
 date: "公開済み"

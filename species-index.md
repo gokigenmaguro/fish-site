@@ -25,6 +25,7 @@ wide: true
     <span class="num">Fish No.{{ sp.num }}</span>
     <h3>{{ sp.name }}</h3>
     <p class="sci">{{ sp.scientific }}</p>
+    {% if sp.name_en %}<p class="en-name">{{ sp.name_en }}</p>{% endif %}
     <span class="fam">{{ sp.family }}</span>
     <p class="date">{{ sp.date }}</p>
     <p class="links"><a href="{{ sp.url | relative_url }}">図鑑ページを見る</a></p>

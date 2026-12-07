@@ -5,6 +5,7 @@ permalink: /analyzer/ep4/
 num: 4
 name: スジクロハギ
 scientific: Acanthurus leucopareius
+name_en: Whitebar surgeonfish
 family: ニザダイ科
 image: /assets/ep04.jpg
 date: "公開済み"

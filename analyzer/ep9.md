@@ -5,6 +5,7 @@ permalink: /analyzer/ep9/
 num: 9
 name: タテジマキンチャクダイ
 scientific: Pomacanthus imperator
+name_en: Emperor angelfish
 family: キンチャクダイ科
 image: /assets/ep09.jpg
 date: "公開済み"

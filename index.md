@@ -39,6 +39,7 @@ hero: true
     <span class="num">Fish No.{{ sp.num }}</span>
     <h3>{{ sp.name }}</h3>
     <p class="sci">{{ sp.scientific }}</p>
+    {% if sp.name_en %}<p class="en-name">{{ sp.name_en }}</p>{% endif %}
     <span class="fam">{{ sp.family }}</span>
     <p class="date">{{ sp.latest_date }}</p>
     <p class="links"><a href="{{ sp.url | relative_url }}">図鑑ページを見る</a></p>
@@ -58,6 +59,7 @@ hero: true
     <span class="num">第{{ ep.num }}話</span>{% if ep.note %} <span class="num special">{{ ep.note }}</span>{% endif %}
     <h3>{{ ep.name }}</h3>
     <p class="sci">{{ ep.scientific }}</p>
+    {% if ep.name_en %}<p class="en-name">{{ ep.name_en }}</p>{% endif %}
     <span class="fam">{{ ep.family }}</span>
     <p class="date">{{ ep.date }}</p>
     <p class="links"><a href="{{ '/analyzer/ep' | append: ep.num | append: '/' | relative_url }}">解析ページを見る</a></p>

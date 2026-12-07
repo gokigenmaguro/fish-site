@@ -4,63 +4,71 @@
   scientific: Parupeneus ciliatus
   family: ヒメジ科
   date: 公開済み
-  youtube: "https://www.youtube.com/shorts/2eA-6reMqNc"
+  youtube: https://www.youtube.com/shorts/2eA-6reMqNc
+  name_en: Blacksaddle goatfish
 - num: 2
   name: ツノダシ
   image: /assets/ep02.jpg
   scientific: Zanclus cornutus
   family: ツノダシ科
   date: 公開済み
-  youtube: "https://www.youtube.com/shorts/aqSEfoKg69c"
+  youtube: https://www.youtube.com/shorts/aqSEfoKg69c
+  name_en: Moorish idol
 - num: 3
   name: ミナミイソスズメダイ
   image: /assets/ep03.jpg
   scientific: Pomacentrus sp.
   family: スズメダイ科
   date: 公開済み
-  youtube: "https://www.youtube.com/shorts/SGjUdGFQdgQ"
+  youtube: https://www.youtube.com/shorts/SGjUdGFQdgQ
 - num: 4
   name: スジクロハギ
   image: /assets/ep04.jpg
   scientific: Acanthurus leucopareius
   family: ニザダイ科
   date: 公開済み
-  youtube: "https://www.youtube.com/shorts/zydch3gyKHE"
+  youtube: https://www.youtube.com/shorts/zydch3gyKHE
+  name_en: Whitebar surgeonfish
 - num: 5
   name: ハクセイハギ
   image: /assets/ep05.jpg
   scientific: Cantherhines dumerilii
   family: カワハギ科
   date: 公開済み
-  youtube: "https://www.youtube.com/shorts/fCENI233PSk"
+  youtube: https://www.youtube.com/shorts/fCENI233PSk
+  name_en: Whitespotted filefish
 - num: 6
   name: アジアコショウダイ幼魚
   image: /assets/ep06.jpg
   scientific: Plectorhinchus picus
   family: イサキ科
   date: 公開済み
-  youtube: "https://www.youtube.com/shorts/W8Pxk6p13Lw"
+  youtube: https://www.youtube.com/shorts/W8Pxk6p13Lw
+  name_en: Dotted sweetlips
 - num: 7
   name: ノコギリダイ
   image: /assets/ep07.jpg
   scientific: Gnathodentex aureolineatus
   family: フエフキダイ科
   date: 公開済み
-  youtube: "https://www.youtube.com/shorts/Cjj7xKBAk3U"
+  youtube: https://www.youtube.com/shorts/Cjj7xKBAk3U
+  name_en: Striped large-eye bream
 - num: 8
   name: マダラハタ
   image: /assets/ep08.jpg
   scientific: Epinephelus polyphekadion
   family: ハタ科
   date: 公開済み
-  youtube: "https://www.youtube.com/shorts/tLaZBrwx4qQ"
+  youtube: https://www.youtube.com/shorts/tLaZBrwx4qQ
+  name_en: Camouflage grouper
 - num: 9
   name: タテジマキンチャクダイ
   image: /assets/ep09.jpg
   scientific: Pomacanthus imperator
   family: キンチャクダイ科
   date: 公開済み
-  youtube: "https://www.youtube.com/shorts/MijhIWypmXA"
+  youtube: https://www.youtube.com/shorts/MijhIWypmXA
+  name_en: Emperor angelfish
 - num: 10
   name: アオウミガメ
   image: /assets/ep10.jpg
@@ -68,15 +76,17 @@
   family: ウミガメ科
   date: 公開済み
   note: スペシャル版
-  youtube: "https://www.youtube.com/shorts/6Z-ME3WdP18"
+  youtube: https://www.youtube.com/shorts/6Z-ME3WdP18
+  name_en: Green sea turtle
 - num: 11
   name: ナンヨウブダイ
   image: /assets/ep11.jpg
   scientific: Chlorurus microrhinos
   family: ブダイ科
-  date: 2026-12-02 公開
+  date: 公開済み
   pixta: https://pixta.jp/footage/144587376
-  youtube: "https://www.youtube.com/shorts/_oHBpBIZ7_Y"
+  youtube: https://www.youtube.com/shorts/_oHBpBIZ7_Y
+  name_en: Pacific steephead parrotfish
 - num: 12
   name: アカヒメジ
   name_en: Yellowfin goatfish
@@ -84,8 +94,8 @@
   scientific: Mulloidichthys vanicolensis
   family: ヒメジ科
   family_en: Goatfishes
-  date: 2026-12-04 公開
-  youtube: "https://www.youtube.com/shorts/pjR7a2sMzYs"
+  date: 公開済み
+  youtube: https://www.youtube.com/shorts/pjR7a2sMzYs
 - num: 13
   name: フタスジリュウキュウスズメダイ
   name_en: Reticulate dascyllus
@@ -93,8 +103,8 @@
   scientific: Dascyllus reticulatus
   family: スズメダイ科
   family_en: Damselfishes
-  date: 2026-12-07 公開
-  youtube: "https://www.youtube.com/shorts/iaJg9cbLxt0"
+  date: 公開済み
+  youtube: https://www.youtube.com/shorts/iaJg9cbLxt0
 - num: 14
   name: バラハタ
   name_en: Yellow-edged lyretail

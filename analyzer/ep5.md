@@ -5,6 +5,7 @@ permalink: /analyzer/ep5/
 num: 5
 name: ハクセイハギ
 scientific: Cantherhines dumerilii
+name_en: Whitespotted filefish
 family: カワハギ科
 image: /assets/ep05.jpg
 date: "公開済み"

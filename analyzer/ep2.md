@@ -5,6 +5,7 @@ permalink: /analyzer/ep2/
 num: 2
 name: ツノダシ
 scientific: Zanclus cornutus
+name_en: Moorish idol
 family: ツノダシ科
 image: /assets/ep02.jpg
 date: "公開済み"

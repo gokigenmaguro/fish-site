@@ -24,6 +24,7 @@ permalink: /analyzer/
     <span class="num">第{{ ep.num }}話</span>{% if ep.note %} <span class="num special">{{ ep.note }}</span>{% endif %}
     <h3>{{ ep.name }}</h3>
     <p class="sci">{{ ep.scientific }}</p>
+    {% if ep.name_en %}<p class="en-name">{{ ep.name_en }}</p>{% endif %}
     <span class="fam">{{ ep.family }}</span>
     <p class="date">{{ ep.date }}</p>
     <p class="links"><a href="{{ '/analyzer/ep' | append: ep.num | append: '/' | relative_url }}">解析ページを見る</a></p>

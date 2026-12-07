@@ -5,6 +5,7 @@ permalink: /analyzer/ep7/
 num: 7
 name: ノコギリダイ
 scientific: Gnathodentex aureolineatus
+name_en: Striped large-eye bream
 family: フエフキダイ科
 image: /assets/ep07.jpg
 date: "公開済み"

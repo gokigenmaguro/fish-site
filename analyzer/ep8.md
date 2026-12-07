@@ -5,6 +5,7 @@ permalink: /analyzer/ep8/
 num: 8
 name: マダラハタ
 scientific: Epinephelus polyphekadion
+name_en: Camouflage grouper
 family: ハタ科
 image: /assets/ep08.jpg
 date: "公開済み"
