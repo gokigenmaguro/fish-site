@@ -19,6 +19,9 @@ photos:
     caption: 全身
   - src: /assets/kichinu3.jpg
     caption: メジャー計測（約39cm）
+records:
+  - date: 2024-05-25
+    url: https://www.instagram.com/p/C7YeZBWvVJT/
 ---
 
 分布:千葉県から九州南岸までの沿岸と瀬戸内海に分布し、内湾や河口の汽水域に多く生息する。

@@ -37,7 +37,8 @@
   .spec h3{font-size:17px;color:#eef6ff;margin:24px 0 8px;border-left:4px solid var(--sea);padding-left:10px;letter-spacing:.05em}
   .spec p, .spec li{font-size:15px;line-height:1.9}
   .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
-  .gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;display:block;border:1px solid var(--line)}
+  .gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;display:block;border:1px solid var(--line);cursor:pointer}
+  .gallery figure.active img{outline:3px solid var(--accent);outline-offset:-3px}
   .gallery figure{margin:0}
   .gallery figcaption{font-size:12px;color:var(--muted);margin-top:4px}
   .records{list-style:none;margin:10px 0 0;padding:0}
@@ -128,7 +129,7 @@
     <h2>{{ page.title }}</h2>
     <p class="sci">{{ page.scientific }}</p>
     {% if page.name_en %}<p class="en-name">{{ page.name_en }}</p>{% endif %}
-    {% if page.image %}<img class="photo" src="{{ page.image | relative_url }}" alt="{{ page.title }}">{% endif %}
+    {% if page.image %}<img class="photo" id="main-photo" src="{{ page.image | relative_url }}" alt="{{ page.title }}">{% endif %}
     <table class="spec-table">
       <tr><th>分類</th><td>{% if page.classification %}{{ page.classification }}{% else %}{{ page.order }} {{ page.family }} {{ page.genus }}{% endif %}</td></tr>
       <tr><th>釣った日（投稿日）</th><td>{{ page.date }}</td></tr>
@@ -163,5 +164,22 @@
 <footer>
   <div class="wrap">自分で釣った魚だけの釣魚図鑑 ／ <a href="{{ '/privacy.html' | relative_url }}">プライバシーポリシー</a></div>
 </footer>
+<script>
+(function(){
+  var main=document.getElementById('main-photo');
+  if(!main) return;
+  var figs=document.querySelectorAll('.gallery figure');
+  figs.forEach(function(fig){
+    var img=fig.querySelector('img');
+    if(!img) return;
+    img.addEventListener('click',function(){
+      main.src=img.src;
+      figs.forEach(function(f){f.classList.remove('active');});
+      fig.classList.add('active');
+      main.scrollIntoView({behavior:'smooth',block:'center'});
+    });
+  });
+})();
+</script>
 </body>
 </html>

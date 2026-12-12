@@ -14,7 +14,6 @@ date: 2019-02-16
 instagram: https://www.instagram.com/p/Bt9Wwb2n_aa/
 photos:
   - src: /assets/species/fish-26/01.jpg
-  - src: /assets/species/fish-26/02.jpg
   - src: /assets/species/fish-26/03.jpg
 records:
   - date: 2019-02-16

@@ -9,7 +9,7 @@ classification: スズキ目 アゴアマダイ科 アゴアマダイ属
 order: スズキ目
 family: アゴアマダイ科
 genus: アゴアマダイ属
-image: /assets/species/fish-72/01.jpg
+image: /assets/species/fish-72/02.jpg
 date: 2022-12-21
 instagram: https://www.instagram.com/p/CmdJl0svTbP/
 photos:

@@ -15,7 +15,6 @@ instagram: https://www.instagram.com/p/CfASyX7PCcU/
 photos:
   - src: /assets/species/fish-66/01.jpg
   - src: /assets/species/fish-66/02.jpg
-  - src: /assets/species/fish-66/03.jpg
   - src: /assets/species/fish-66/04.jpg
   - src: /assets/species/fish-66/05.jpg
 records:

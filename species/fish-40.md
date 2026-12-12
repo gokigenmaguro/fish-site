@@ -17,7 +17,6 @@ photos:
   - src: /assets/species/fish-40/02.jpg
   - src: /assets/species/fish-40/03.jpg
   - src: /assets/species/fish-40/04.jpg
-  - src: /assets/species/fish-40/05.jpg
 records:
   - date: 2020-02-19
     url: https://www.instagram.com/p/B8xWo9xJO5z/
