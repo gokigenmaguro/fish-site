@@ -4,6 +4,12 @@ title: トップ
 hero: true
 ---
 
+<div style="background:var(--card);border:1px solid #6db9ff;border-radius:12px;padding:16px 18px;margin:0 0 18px">
+  <h2 style="margin:0 0 6px">FISH ANALYZER 総集編vol.1 公開中</h2>
+  <p style="margin:0 0 12px">解析No.1からNo.15までを一気見できる長編動画です。画像をクリックするとYouTubeで開きます。</p>
+  <a href="https://www.youtube.com/watch?v=iyIjWzZ34pc" target="_blank" rel="noopener"><img src="{{ '/assets/compilation-vol1-banner.svg' | relative_url }}" alt="FISH ANALYZER 総集編vol.1" style="width:100%;height:auto;border-radius:8px;display:block"></a>
+</div>
+
 <p style="text-align:right;margin:0 0 12px;font-size:13px"><span style="display:inline-block;border:1px solid #6db9ff;border-radius:999px;padding:4px 4px"><span style="color:#ffb703;font-weight:700;padding:0 10px">日本語</span><span style="color:#3363b8">|</span><a href="{{ '/en/' | relative_url }}" style="color:#6db9ff;text-decoration:none;padding:0 10px">English</a></span></p>
 
 <div class="lead">
