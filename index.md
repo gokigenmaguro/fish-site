@@ -24,9 +24,9 @@ hero: true
 
 <div class="ad-slot">
   <span class="ad-label">広告</span>
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BIJG5+FA4LAA+4NJ4+6GZCH" rel="nofollow">
-  <img border="0" width="728" height="90" alt="" src="https://www28.a8.net/svt/bgt?aid=261205493924&wid=003&eno=01&mid=s00000021712001087000&mc=1"></a>
-  <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BIJG5+FA4LAA+4NJ4+6GZCH" alt="">
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BIJG5+FA4LAA+4NJ4+6HMHT" rel="nofollow">
+  <img border="0" width="728" height="90" alt="" src="https://www29.a8.net/svt/bgt?aid=261205493924&wid=003&eno=01&mid=s00000021712001090000&mc=1"></a>
+  <img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BIJG5+FA4LAA+4NJ4+6HMHT" alt="">
 </div>
 
 ## 釣魚図鑑（新着）
